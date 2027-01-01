@@ -1,0 +1,881 @@
+WEBVTT
+
+1
+00:00:00.710 --> 00:00:04.470
+Previously at Gramps' V8 Speed Shop: In episode three,
+
+2
+00:00:04.510 --> 00:00:09.670
+we used our open-top step-five V8 block as a live physics lab to master
+
+3
+00:00:09.710 --> 00:00:13.550
+Nicolaus Otto's 720-degree four-stroke cycle:
+
+4
+00:00:13.590 --> 00:00:17.390
+intake, compression, power, and exhaust, or suck,
+
+5
+00:00:17.430 --> 00:00:18.890
+squeeze, bang, blow.
+
+6
+00:00:19.350 --> 00:00:21.590
+Griz saw how the ideal gas law,
+
+7
+00:00:21.630 --> 00:00:27.790
+PV equals nRT, and 10-to-1 adiabatic compression pack fuel and oxygen molecules
+
+8
+00:00:27.830 --> 00:00:32.210
+tight and hot before ignition, while high-octane fuel prevents engine knock.
+
+9
+00:00:32.750 --> 00:00:38.030
+We watched eight cylinders fire 90 degrees apart for nonstop overlapping V8
+
+10
+00:00:38.070 --> 00:00:42.230
+torque, planted our half-speed camshaft detective clue,
+
+11
+00:00:42.270 --> 00:00:46.430
+and reflected on Ecclesiastes chapter 3 and Galatians 6:9,
+
+12
+00:00:46.470 --> 00:00:49.610
+never growing weary in seasons of faithful preparation.
+
+13
+00:00:50.270 --> 00:00:56.350
+Now, how does a V8 open and seal 16 supersonic doorways 25 times every
+
+14
+00:00:56.390 --> 00:00:59.530
+second? Let's build the cylinder heads and 16 valves.
+
+15
+00:01:01.170 --> 00:01:04.530
+Welcome to episode 4, Thaniel, Griz, Haddie,
+
+16
+00:01:04.570 --> 00:01:06.730
+James, Laila, and Ben.
+
+17
+00:01:06.770 --> 00:01:09.010
+Today, we are tackling manual steps 6,
+
+18
+00:01:09.050 --> 00:01:13.130
+7, 8, 9, and 12 on pages P10 through P13,
+
+19
+00:01:13.170 --> 00:01:17.730
+assembling both cylinder heads, installing 16 spring-loaded poppet valves,
+
+20
+00:01:17.770 --> 00:01:20.630
+and building the red seesaw rocker arm carriers.
+
+21
+00:01:21.450 --> 00:01:24.570
+First, let's bust a giant myth about engines.
+
+22
+00:01:24.610 --> 00:01:26.850
+Even though mechanics joke about suck, squeeze,
+
+23
+00:01:26.890 --> 00:01:30.450
+bang, blow, a piston cannot actually pull on air.
+
+24
+00:01:30.490 --> 00:01:31.850
+Air isn't a rope.
+
+25
+00:01:31.890 --> 00:01:36.250
+Instead, right now at sea level, Earth's blanket of air presses on every square
+
+26
+00:01:36.290 --> 00:01:39.990
+inch of your body at 14.7 pounds per square inch.
+
+27
+00:01:40.590 --> 00:01:42.790
+When a piston drops down on the intake stroke,
+
+28
+00:01:42.830 --> 00:01:47.110
+pressure inside the cylinder drops below 14.7 PSI,
+
+29
+00:01:47.150 --> 00:01:51.070
+and the weight of the atmosphere outside shoves fresh air rushing through
+
+30
+00:01:51.110 --> 00:01:54.010
+the open intake port at over 200 miles per hour.
+
+31
+00:01:54.790 --> 00:02:00.350
+Early V8s like Henry Ford's famous 1932 flathead V8 tucked their valves beside
+
+32
+00:02:00.390 --> 00:02:03.350
+the cylinders in the block, forcing air to make a tight,
+
+33
+00:02:03.390 --> 00:02:04.650
+power-robbing U-turn.
+
+34
+00:02:05.230 --> 00:02:11.070
+Modern overhead valve or OHV V8s moved all 16 mushroom-shaped poppet valves
+
+35
+00:02:11.110 --> 00:02:14.270
+straight into the cylinder heads right above the pistons.
+
+36
+00:02:14.310 --> 00:02:17.490
+And why does every valve wear a stiff steel coil spring?
+
+37
+00:02:17.930 --> 00:02:23.570
+Because at 6,000 RPM, each valve blasts open and slams shut 50 times per
+
+38
+00:02:23.610 --> 00:02:27.330
+second. Without stiff coil springs, the valves couldn't keep up.
+
+39
+00:02:27.370 --> 00:02:30.490
+They would bounce open in mid-air, called valve float,
+
+40
+00:02:30.530 --> 00:02:33.030
+losing compression or crashing into the rising piston.
+
+41
+00:02:34.320 --> 00:02:38.600
+Griz, check out the extreme chemistry difference between the two valves sitting
+
+42
+00:02:38.640 --> 00:02:41.040
+side by side in every cylinder head.
+
+43
+00:02:41.080 --> 00:02:45.720
+Every time the intake valve opens, a cool mist of fresh air and vaporized
+
+44
+00:02:45.760 --> 00:02:49.020
+gasoline rushes across its metal back, cooling it right down.
+
+45
+00:02:49.240 --> 00:02:51.920
+And remember from n equals PV over RT,
+
+46
+00:02:51.960 --> 00:02:56.800
+that colder, denser air packs more oxygen molecules into every liter,
+
+47
+00:02:56.840 --> 00:02:59.340
+raising what engineers call volumetric efficiency.
+
+48
+00:02:59.900 --> 00:03:04.440
+That's why race cars and turbocharged trucks use cold air intakes and intercoolers.
+
+49
+00:03:04.480 --> 00:03:07.680
+Now, pity the poor exhaust valve right next door.
+
+50
+00:03:07.720 --> 00:03:13.960
+25 to 50 times every second, white-hot exhaust gas at 1,400 degrees Fahrenheit,
+
+51
+00:03:14.000 --> 00:03:17.640
+hot enough to make ordinary steel glow cherry red and droop like taffy,
+
+52
+00:03:17.680 --> 00:03:19.260
+blasts right around its head.
+
+53
+00:03:19.580 --> 00:03:23.380
+How do chemists keep exhaust valves from melting in heavy-duty V8s,
+
+54
+00:03:23.420 --> 00:03:25.340
+race engines, and aircraft engines?
+
+55
+00:03:25.380 --> 00:03:27.380
+Two brilliant breakthroughs.
+
+56
+00:03:27.420 --> 00:03:32.140
+First, they alloy the exhaust valve from austenitic stainless steels or Inconel,
+
+57
+00:03:32.180 --> 00:03:36.560
+a nickel-chromium superalloy that keeps its crystal strength at red-hot temperatures.
+
+58
+00:03:37.180 --> 00:03:41.580
+Second, engineers drill the stem of the exhaust valve hollow and fill it halfway
+
+59
+00:03:41.620 --> 00:03:46.400
+with pure elemental metallic sodium, symbol Na on Griz's periodic table.
+
+60
+00:03:46.900 --> 00:03:52.020
+Metallic sodium melts into a silvery liquid at just 208 degrees Fahrenheit.
+
+61
+00:03:52.060 --> 00:03:55.020
+As the valve snaps up and down thousands of times a minute,
+
+62
+00:03:55.060 --> 00:03:59.260
+that liquid sodium sloshes violently like a microscopic cocktail shaker,
+
+63
+00:03:59.300 --> 00:04:02.980
+absorbing fierce heat from the glowing valve head and carrying it up the stem
+
+64
+00:04:03.020 --> 00:04:04.720
+into the water-cooled valve guide.
+
+65
+00:04:05.180 --> 00:04:08.240
+Liquid metal cooling sealed inside a moving valve.
+
+66
+00:04:09.530 --> 00:04:14.210
+Before we touch step six, turn on your engineer's eagle eye because step seven,
+
+67
+00:04:14.250 --> 00:04:18.930
+eight, and nine hide two big differences between our plastic kit and a real
+
+68
+00:04:18.970 --> 00:04:23.190
+V8. Look closely at the step seven diagram on page P10.
+
+69
+00:04:23.570 --> 00:04:26.930
+In our Playz kit, you push the gray valve stem down from the top
+
+70
+00:04:26.970 --> 00:04:30.370
+of the cylinder head and then snap a little flat valve cap onto the
+
+71
+00:04:30.410 --> 00:04:32.850
+bottom inside the combustion chamber.
+
+72
+00:04:32.890 --> 00:04:35.430
+Why did the toy factory design it backwards like that?
+
+73
+00:04:35.810 --> 00:04:39.530
+So nine-year-old fingers can snap it together without a heavy hydraulic valve
+
+74
+00:04:39.570 --> 00:04:43.810
+spring compressor. In a real V8, if a valve were held on from underneath
+
+75
+00:04:43.850 --> 00:04:48.730
+by a snap cap, 1,000 PSI of explosion pressure would pop the cap off
+
+76
+00:04:48.770 --> 00:04:50.230
+or blow the stem through the roof.
+
+77
+00:04:50.990 --> 00:04:55.910
+Instead, a real poppet valve is forged in one solid stainless steel mushroom
+
+78
+00:04:55.950 --> 00:04:59.390
+piece and slid up from underneath the cylinder head.
+
+79
+00:04:59.430 --> 00:05:01.910
+That way, the harder the explosion pushes upward,
+
+80
+00:05:01.950 --> 00:05:06.150
+the tighter the 45-degree valve head wedges into its hardened steel seat,
+
+81
+00:05:06.190 --> 00:05:07.630
+self-sealing under pressure.
+
+82
+00:05:08.190 --> 00:05:12.870
+Up on top, a heavy compressor squeezes the coil spring down while two tiny
+
+83
+00:05:12.910 --> 00:05:17.010
+tapered half cones called split keepers lock into a groove on the stem.
+
+84
+00:05:17.670 --> 00:05:20.910
+An eagle eye catch number two, in steps eight and nine,
+
+85
+00:05:20.950 --> 00:05:25.270
+we bolt clear plastic heads straight onto the clear plastic block with zero
+
+86
+00:05:25.310 --> 00:05:30.630
+gasket in between. A real metal V8 sandwiches a precision multi-layer steel
+
+87
+00:05:30.670 --> 00:05:35.710
+head gasket between block and head, sealing 1,000 PSI fire inside the cylinders
+
+88
+00:05:35.750 --> 00:05:39.450
+while keeping pressurized oil and coolant passages completely separate.
+
+89
+00:05:40.030 --> 00:05:42.270
+When someone says a car blew a head gasket,
+
+90
+00:05:42.310 --> 00:05:44.130
+that thin steel seal failed.
+
+91
+00:05:45.590 --> 00:05:50.470
+All right, Thaniel and crew, open your manual to page P10 for steps 6
+
+92
+00:05:50.510 --> 00:05:55.350
+and 7. Lay both clear cylinder heads upside down and upright on your soft
+
+93
+00:05:55.390 --> 00:06:00.150
+work mat. In step 6, notice you have two types of clear plastic valve
+
+94
+00:06:00.190 --> 00:06:04.250
+guide strips per head, a thicker guide strip and a narrower guide strip.
+
+95
+00:06:04.710 --> 00:06:08.670
+Match their locating pins to the holes shown in step 6 and press firmly
+
+96
+00:06:08.710 --> 00:06:12.630
+and evenly along the whole strip until every pin clicks flush.
+
+97
+00:06:12.670 --> 00:06:15.530
+If a strip sits bowed, the valves will rub and bind.
+
+98
+00:06:16.310 --> 00:06:19.630
+Now, stop before you open the little bag of 16 metal valve springs for
+
+99
+00:06:19.670 --> 00:06:23.670
+step 7. Here is one of our biggest lessons learned from the YouTube builders.
+
+100
+00:06:23.710 --> 00:06:27.590
+Inside the bag, those fine steel coil springs love to twist together like
+
+101
+00:06:27.630 --> 00:06:28.490
+tangled slinkies.
+
+102
+00:06:29.010 --> 00:06:31.930
+Never yank two tangled springs apart by pulling straight.
+
+103
+00:06:31.970 --> 00:06:34.290
+Pulling stretches the coils permanently out of shape,
+
+104
+00:06:34.330 --> 00:06:37.610
+and worse, one slips and launches across Gramps' living room.
+
+105
+00:06:37.650 --> 00:06:40.810
+Instead, hold tangled springs low over a folded dish towel,
+
+106
+00:06:40.850 --> 00:06:42.930
+which catches runaway springs without bouncing,
+
+107
+00:06:42.970 --> 00:06:46.870
+and gently unscrew them counterclockwise along the wire spiral.
+
+108
+00:06:47.410 --> 00:06:50.370
+Notice the box usually gives you one or two extra spare springs just in
+
+109
+00:06:50.410 --> 00:06:53.530
+case. Slide each coil spring over a valve stem,
+
+110
+00:06:53.570 --> 00:06:54.930
+drop it through the top guide hole,
+
+111
+00:06:54.970 --> 00:06:58.570
+and turn the head over to press each gray bottom valve disk firmly onto
+
+112
+00:06:58.610 --> 00:07:00.350
+the stem tip until it snaps home.
+
+113
+00:07:00.850 --> 00:07:02.810
+When all eight valves are installed in a head,
+
+114
+00:07:02.850 --> 00:07:05.530
+flip it upright and do the eight-key piano test.
+
+115
+00:07:05.570 --> 00:07:09.130
+Press all eight valve stems down one by one like piano keys.
+
+116
+00:07:09.170 --> 00:07:12.870
+Every single valve must spring right back up crisply with zero sticking.
+
+117
+00:07:14.030 --> 00:07:17.350
+Now, turn to page P11 for steps 8 and 9,
+
+118
+00:07:17.390 --> 00:07:21.150
+bolting both cylinder heads onto your open V8 block.
+
+119
+00:07:21.190 --> 00:07:23.750
+Wait a second before driving a single screw.
+
+120
+00:07:23.790 --> 00:07:26.430
+The left and right cylinder heads are handed,
+
+121
+00:07:26.470 --> 00:07:27.990
+and if you put one on backwards,
+
+122
+00:07:28.030 --> 00:07:29.890
+your camshaft won't fit later.
+
+123
+00:07:30.650 --> 00:07:33.190
+How do you guarantee 100% accuracy?
+
+124
+00:07:33.230 --> 00:07:35.430
+Look at two built-in clues.
+
+125
+00:07:35.470 --> 00:07:39.550
+First, inspect the tiny raised numbers molded right into the clear plastic
+
+126
+00:07:39.590 --> 00:07:39.890
+head.
+
+127
+00:07:40.230 --> 00:07:44.310
+In step 8, the head stamped 4 3 2 1 bolts onto the right
+
+128
+00:07:44.350 --> 00:07:47.710
+hand bank when looking from the front five-pin crank snout,
+
+129
+00:07:47.750 --> 00:07:51.790
+while in step 9, the head stamped 5 6 7 8 bolts onto the
+
+130
+00:07:51.830 --> 00:07:52.610
+opposite bank.
+
+131
+00:07:53.270 --> 00:07:57.950
+Second, check the green check mark versus red X inset drawing in your manual.
+
+132
+00:07:57.990 --> 00:08:02.190
+The semicircular half-moon camshaft bearing notches at the front and rear
+
+133
+00:08:02.230 --> 00:08:05.330
+ends must face the exact orientation shown.
+
+134
+00:08:06.030 --> 00:08:09.550
+Each cylinder head uses six medium Screw B fasteners,
+
+135
+00:08:09.590 --> 00:08:12.030
+12 Screw B total across both heads.
+
+136
+00:08:12.070 --> 00:08:15.290
+Double check your tray so you don't grab tiny Screw C by mistake.
+
+137
+00:08:16.070 --> 00:08:19.910
+And here is how we tighten them like a real NASCAR engine builder.
+
+138
+00:08:19.950 --> 00:08:23.750
+Never crank one corner screw down tight first while the other five holes are
+
+139
+00:08:23.790 --> 00:08:26.330
+empty. That tilts and stresses the head.
+
+140
+00:08:26.710 --> 00:08:31.350
+Instead, start all six Screw B loosely by two threads first.
+
+141
+00:08:31.390 --> 00:08:35.350
+Then, tighten from the center outward in a crisscross X pattern.
+
+142
+00:08:35.390 --> 00:08:39.110
+Snug the middle pair first, then cross diagonally to the front corners,
+
+143
+00:08:39.150 --> 00:08:41.130
+and cross diagonally to the rear corners.
+
+144
+00:08:41.410 --> 00:08:44.230
+Two finger snug passes without stripping the plastic.
+
+145
+00:08:45.730 --> 00:08:48.450
+While our hands are in precision valve train mode,
+
+146
+00:08:48.490 --> 00:08:52.370
+peek ahead one page to step 12 on page P13.
+
+147
+00:08:52.410 --> 00:08:56.570
+Notice that step 12 is a standalone subassembly on the workbench before the
+
+148
+00:08:56.610 --> 00:09:00.790
+camshafts lock down, building our two red rocker arm carriers.
+
+149
+00:09:01.450 --> 00:09:03.490
+What does a rocker arm actually do?
+
+150
+00:09:03.530 --> 00:09:06.610
+It's a tough little first class seesaw lever.
+
+151
+00:09:06.650 --> 00:09:10.450
+When a spinning camshaft lobe pushes one side of the red rocker arm,
+
+152
+00:09:10.490 --> 00:09:14.690
+the rocker pivots on its shaft and pushes the spring loaded valve stem open
+
+153
+00:09:14.730 --> 00:09:16.910
+at the exact microsecond required.
+
+154
+00:09:17.370 --> 00:09:21.410
+That's why veteran mechanics call the covers on top of a V8 rocker covers
+
+155
+00:09:21.450 --> 00:09:23.450
+just as often as valve covers.
+
+156
+00:09:23.490 --> 00:09:27.810
+For step 12, lay out the two long clear rocker carrier frames,
+
+157
+00:09:27.850 --> 00:09:32.730
+the 16 red plastic rocker arms, and 10 small Screw C fasteners,
+
+158
+00:09:32.770 --> 00:09:34.110
+five Screw C per carrier.
+
+159
+00:09:34.810 --> 00:09:38.450
+Notice how the 16 red rockers pair up into eight sets of two,
+
+160
+00:09:38.490 --> 00:09:42.770
+one intake rocker and one exhaust rocker for each of our eight cylinders.
+
+161
+00:09:42.810 --> 00:09:45.210
+Set the red rockers into their carrier slots,
+
+162
+00:09:45.250 --> 00:09:48.490
+lay the little clear retainer caps over the pivot bars,
+
+163
+00:09:48.530 --> 00:09:52.890
+and drive your five small Screw C per bank gently snug with your magnetized
+
+164
+00:09:52.930 --> 00:09:53.790
+blue screwdriver.
+
+165
+00:09:54.370 --> 00:09:59.170
+Give every red rocker a gentle fingertip tap to verify all 16 seesaws pivot
+
+166
+00:09:59.210 --> 00:10:03.050
+freely, and set both completed rocker carriers safely in your tray,
+
+167
+00:10:03.090 --> 00:10:05.750
+ready to drop right over the camshafts in episode five.
+
+168
+00:10:07.170 --> 00:10:11.490
+Look at the two cylinder heads gleaming on top of our V8 now.
+
+169
+00:10:11.530 --> 00:10:17.530
+16 precision spring-loaded valves standing guard over the heart of the engine.
+
+170
+00:10:17.570 --> 00:10:20.030
+Think about what those 16 valves really are.
+
+171
+00:10:20.750 --> 00:10:25.850
+They are gatekeepers. Eight intake valves guard what is allowed into the combustion
+
+172
+00:10:25.890 --> 00:10:29.850
+chamber, and eight exhaust valves govern what comes out.
+
+173
+00:10:29.890 --> 00:10:34.450
+Every mechanic knows that if dirty sand or water sneaks past an unguarded
+
+174
+00:10:34.490 --> 00:10:38.330
+intake into the cylinders, it scores the walls and wrecks the engine from
+
+175
+00:10:38.370 --> 00:10:39.190
+the inside out.
+
+176
+00:10:39.990 --> 00:10:44.030
+And what comes blasting out the exhaust tells a trained mechanic immediately
+
+177
+00:10:44.070 --> 00:10:47.110
+what is burning inside the heart of the engine.
+
+178
+00:10:47.150 --> 00:10:51.430
+Scripture uses that exact truth to teach us about two gates in our own
+
+179
+00:10:51.470 --> 00:10:55.830
+lives, the intake gate of our hearts and minds and the output gate of
+
+180
+00:10:55.870 --> 00:10:56.650
+our tongues.
+
+181
+00:10:57.550 --> 00:11:01.910
+First, listen to King Solomon's fatherly charge to his son in Proverbs chapter
+
+182
+00:11:01.950 --> 00:11:06.190
+4 verse 23. Keep your heart with all vigilance,
+
+183
+00:11:06.230 --> 00:11:08.330
+for from it flow the springs of life.
+
+184
+00:11:09.150 --> 00:11:13.990
+In Hebrew wisdom, keeping or guarding your heart pictures watchmen standing
+
+185
+00:11:14.030 --> 00:11:17.950
+alert at the city gates, deciding carefully what enters.
+
+186
+00:11:17.990 --> 00:11:21.950
+What we watch on screens, the music and jokes we soak in,
+
+187
+00:11:21.990 --> 00:11:24.990
+the attitudes and friends we welcome inside,
+
+188
+00:11:25.030 --> 00:11:26.250
+none of that stays neutral.
+
+189
+00:11:26.810 --> 00:11:30.330
+It shapes everything that flows out of our lives.
+
+190
+00:11:30.370 --> 00:11:32.850
+Second, in the New Testament book of James,
+
+191
+00:11:32.890 --> 00:11:35.690
+written by James, the half brother of our Lord Jesus,
+
+192
+00:11:35.730 --> 00:11:40.490
+to practical everyday believers, James actually uses mechanical engineering
+
+193
+00:11:40.530 --> 00:11:44.830
+illustrations to show the enormous power of what comes out of our mouths.
+
+194
+00:11:45.550 --> 00:11:49.970
+Listen to James chapter 3 verses 3 through 5 and 9 through 10.
+
+195
+00:11:50.010 --> 00:11:53.650
+If we put bits into the mouths of horses so that they obey us,
+
+196
+00:11:53.690 --> 00:11:55.670
+we guide their whole bodies as well.
+
+197
+00:11:56.170 --> 00:11:57.770
+Look at the ships also.
+
+198
+00:11:57.810 --> 00:12:00.690
+Though they are so large and are driven by strong winds,
+
+199
+00:12:00.730 --> 00:12:04.450
+they are guided by a very small rudder wherever the will of the pilot
+
+200
+00:12:04.490 --> 00:12:08.130
+directs. So also the tongue is a small member,
+
+201
+00:12:08.170 --> 00:12:09.990
+yet it boasts of great things.
+
+202
+00:12:10.750 --> 00:12:15.670
+How great a forest is set ablaze by such a small fire.
+
+203
+00:12:15.710 --> 00:12:18.230
+With it we bless our Lord and Father,
+
+204
+00:12:18.270 --> 00:12:21.690
+and with it we curse people who are made in the likeness of God.
+
+205
+00:12:22.510 --> 00:12:26.550
+From the same mouth come blessing and cursing.
+
+206
+00:12:26.590 --> 00:12:30.630
+My brothers, these things ought not to be so.
+
+207
+00:12:30.670 --> 00:12:32.550
+Think about James's picture.
+
+208
+00:12:32.590 --> 00:12:36.990
+A rudder on a giant sailing ship looks tiny compared to the hull,
+
+209
+00:12:37.030 --> 00:12:40.730
+just like our little plastic valves look small next to the whole V8.
+
+210
+00:12:41.410 --> 00:12:46.850
+Yet that small rudder steers the ship safely into harbor or wrecks it on
+
+211
+00:12:46.890 --> 00:12:53.450
+the rocks. A careless, cruel, or dishonest word is like a stray spark setting
+
+212
+00:12:53.490 --> 00:12:57.050
+dry timber on fire, while truthful, kind,
+
+213
+00:12:57.090 --> 00:13:00.170
+encouraging words build up brothers, sisters,
+
+214
+00:13:00.210 --> 00:13:01.590
+classmates, and neighbors.
+
+215
+00:13:02.450 --> 00:13:06.770
+Thaniel, Griz, Haddie, James, Laila, and Ben,
+
+216
+00:13:06.810 --> 00:13:11.770
+let's ask the Lord Jesus to help us guard our intake gates with wisdom
+
+217
+00:13:11.810 --> 00:13:15.130
+and use our words to honor God and lift others up.
+
+218
+00:13:16.050 --> 00:13:20.490
+Get ready for episode 5 where we install the mechanical computer,
+
+219
+00:13:20.530 --> 00:13:25.090
+camshafts, and crack the biggest detective mystery in the whole instruction
+
+220
+00:13:25.130 --> 00:13:25.550
+manual.

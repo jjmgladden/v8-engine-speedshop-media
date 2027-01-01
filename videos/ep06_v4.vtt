@@ -1,0 +1,777 @@
+WEBVTT
+
+1
+00:00:00.910 --> 00:00:04.830
+Previously at Gramps' V8 Speed Shop: In episode 5,
+
+2
+00:00:04.870 --> 00:00:09.790
+we installed the mechanical brain of our V8 across steps 10 through 18.
+
+3
+00:00:09.830 --> 00:00:15.470
+We saw how egg-shaped camshaft lobes program valve lift and duration in steel,
+
+4
+00:00:15.510 --> 00:00:18.830
+compared pushrod V8s with overhead cam V8s,
+
+5
+00:00:18.870 --> 00:00:24.750
+and explored with Griz why hot non-polar motor oil swells rubber HNBR timing
+
+6
+00:00:24.790 --> 00:00:27.570
+belts while lubricating steel timing chains.
+
+7
+00:00:28.050 --> 00:00:31.430
+Our eagle eye cracked the big step 16 gear mystery,
+
+8
+00:00:31.470 --> 00:00:36.830
+catching 17 crank teeth driving 14 cam teeth instead of a real four-stroke
+
+9
+00:00:36.870 --> 00:00:38.010
+one-to-two reduction.
+
+10
+00:00:38.610 --> 00:00:40.690
+We sorted lobes D A C B,
+
+11
+00:00:40.730 --> 00:00:43.210
+B C A D, and one through eight,
+
+12
+00:00:43.250 --> 00:00:48.130
+used the upside-down dangle-and-flip rocker trick and Vic's one idler belt
+
+13
+00:00:48.170 --> 00:00:53.370
+tensioner trick, and reflected on Amos 7 and 2 Timothy 2:15,
+
+14
+00:00:53.410 --> 00:00:57.750
+measuring our work and lives by God's straight plumb line of truth.
+
+15
+00:00:58.330 --> 00:01:01.530
+Now, where does two-thirds of all gasoline heat go?
+
+16
+00:01:01.570 --> 00:01:06.530
+And why have we been guarding one special flanged Screw A since episode one?
+
+17
+00:01:06.570 --> 00:01:07.270
+Let's find out.
+
+18
+00:01:08.530 --> 00:01:11.730
+Welcome to episode 6, Thaniel, Griz, Haddie,
+
+19
+00:01:11.770 --> 00:01:13.610
+James, Laila, and Ben.
+
+20
+00:01:13.650 --> 00:01:19.250
+Today we are building manual steps 19 through 24 on pages P16 through P18,
+
+21
+00:01:19.290 --> 00:01:21.690
+the front cooling fan, clear timing cover,
+
+22
+00:01:21.730 --> 00:01:25.350
+lower crankshaft harmonic balancer, and accessory fan belt.
+
+23
+00:01:25.610 --> 00:01:30.890
+Let's kick off right in Griz's wheelhouse with the second law of thermodynamics.
+
+24
+00:01:30.930 --> 00:01:35.010
+Back in episode 1, the first law told us energy is conserved.
+
+25
+00:01:35.050 --> 00:01:37.430
+It can't be created from nothing or destroyed.
+
+26
+00:01:37.810 --> 00:01:43.250
+So, why can't a clever engineer turn 100% of gasoline's heat energy into wheel
+
+27
+00:01:43.290 --> 00:01:48.450
+horsepower? French physicist Sadi Carnot discovered that heat only does mechanical
+
+28
+00:01:48.490 --> 00:01:52.410
+work while flowing from a high temperature to a lower temperature,
+
+29
+00:01:52.450 --> 00:01:57.350
+meaning every real heat engine must shed waste heat as entropy increases.
+
+30
+00:01:58.090 --> 00:02:02.770
+In a typical gasoline V8, engineers call the energy split the rule of thirds.
+
+31
+00:02:02.810 --> 00:02:07.090
+Only about one third of fuel energy pushes your truck down the highway.
+
+32
+00:02:07.130 --> 00:02:09.410
+One third blasts out the hot tailpipe,
+
+33
+00:02:09.450 --> 00:02:13.630
+and a full one third soaks straight into the metal cylinder walls and heads.
+
+34
+00:02:13.890 --> 00:02:18.410
+Enough heat at highway speed to warm two entire houses in January.
+
+35
+00:02:18.450 --> 00:02:22.770
+Without cooling, pistons would swell and weld shut inside 2 minutes.
+
+36
+00:02:22.810 --> 00:02:25.630
+And why don't real radiators use plain tap water?
+
+37
+00:02:25.970 --> 00:02:29.890
+Plain water freezes solid into expanding ice at 32 degrees Fahrenheit,
+
+38
+00:02:29.930 --> 00:02:34.810
+cracking cast iron blocks, and boils into steam pockets at 212 degrees.
+
+39
+00:02:34.850 --> 00:02:39.370
+So, chemists mix 50% water with 50% ethylene glycol,
+
+40
+00:02:39.410 --> 00:02:40.790
+C₂H₆O₂.
+
+41
+00:02:41.290 --> 00:02:45.450
+Its twinned OH groups form strong hydrogen bonds with water molecules,
+
+42
+00:02:45.490 --> 00:02:50.210
+blocking ice crystals down to 34 below zero while raising a pressurized radiator's
+
+43
+00:02:50.250 --> 00:02:53.190
+boiling point above 265 degrees Fahrenheit.
+
+44
+00:02:54.530 --> 00:02:57.930
+How does an engine carry all that fierce heat away?
+
+45
+00:02:57.970 --> 00:03:02.570
+Small lawnmowers, dirt bikes, and classic radial airplane engines use air
+
+46
+00:03:02.610 --> 00:03:07.370
+cooling, casting thin metal fins around the outside of the cylinder so rushing
+
+47
+00:03:07.410 --> 00:03:08.790
+wind blows heat off.
+
+48
+00:03:09.350 --> 00:03:14.970
+But a tightly packed eight-cylinder V8 under a car hood uses liquid cooling.
+
+49
+00:03:15.010 --> 00:03:19.410
+Real V8 blocks and heads are cast hollow with twisting passageways called
+
+50
+00:03:19.450 --> 00:03:23.630
+water jackets wrapping around every cylinder and white-hot exhaust port.
+
+51
+00:03:24.350 --> 00:03:28.490
+A belt-driven centrifugal water pump pushes coolant through the block,
+
+52
+00:03:28.530 --> 00:03:32.730
+past a clever brass valve called a thermostat filled with special wax that
+
+53
+00:03:32.770 --> 00:03:36.090
+stays shut on a frosty morning so your heater warms up fast,
+
+54
+00:03:36.130 --> 00:03:39.630
+then melts and opens right around 195°.
+
+55
+00:03:40.710 --> 00:03:45.310
+Hot red coolant flows forward into the thin aluminum tubes of the radiator,
+
+56
+00:03:45.350 --> 00:03:49.510
+where our spinning seven-blade cooling fan pulls fresh outside air across
+
+57
+00:03:49.550 --> 00:03:53.090
+hundreds of fins, sending cooled liquid right back into the block.
+
+58
+00:03:53.710 --> 00:03:57.150
+Now, look down at the lower crankshaft pulley in step 23.
+
+59
+00:03:57.190 --> 00:04:00.670
+On a real V8, that pulley is super thick and heavy and has a
+
+60
+00:04:00.710 --> 00:04:02.970
+special name, the harmonic balancer.
+
+61
+00:04:03.450 --> 00:04:06.670
+Why? Because steel isn't infinitely rigid.
+
+62
+00:04:06.710 --> 00:04:11.190
+Every time a piston hammers a crank throw with several tons of explosion force,
+
+63
+00:04:11.230 --> 00:04:15.490
+the steel crankshaft twists slightly and snaps back like a struck tuning fork.
+
+64
+00:04:16.090 --> 00:04:19.170
+If those twisting vibrations hit resonance at high RPM,
+
+65
+00:04:19.210 --> 00:04:22.370
+a steel crankshaft can snap clean in two.
+
+66
+00:04:22.410 --> 00:04:26.770
+A harmonic balancer sandwiches a tough vulcanized rubber ring between an inner
+
+67
+00:04:26.810 --> 00:04:29.050
+hub and a heavy outer steel ring,
+
+68
+00:04:29.090 --> 00:04:31.950
+soaking up twisting shock waves into harmless warmth.
+
+69
+00:04:33.440 --> 00:04:36.560
+Time for an engineer's eagle eye you can test on mom,
+
+70
+00:04:36.600 --> 00:04:40.520
+dad, or gramps' real car out in the driveway with an adult present,
+
+71
+00:04:40.560 --> 00:04:42.680
+engine switched off and cool.
+
+72
+00:04:42.720 --> 00:04:45.160
+When you pop the hood of a real car or truck,
+
+73
+00:04:45.200 --> 00:04:49.160
+how can you tell in 3 seconds without taking a single bolt off whether
+
+74
+00:04:49.200 --> 00:04:53.140
+that engine hides a rubber timing belt or a steel timing chain inside?
+
+75
+00:04:53.920 --> 00:04:56.560
+Use our auto shop teacher's cover rule.
+
+76
+00:04:56.600 --> 00:04:59.680
+Look right behind the front pulleys at the timing cover.
+
+77
+00:04:59.720 --> 00:05:03.920
+If that front cover is molded black plastic or crystal clear plastic like
+
+78
+00:05:03.960 --> 00:05:08.240
+step 21 of our model, there is a dry rubber toothed timing belt behind
+
+79
+00:05:08.280 --> 00:05:08.500
+it.
+
+80
+00:05:09.000 --> 00:05:12.880
+If that front cover is heavy die-cast aluminum sealed to the block with silicone
+
+81
+00:05:12.920 --> 00:05:16.040
+gasket maker, it's holding motor oil inside,
+
+82
+00:05:16.080 --> 00:05:18.660
+meaning a steel timing chain lives behind it.
+
+83
+00:05:19.080 --> 00:05:23.440
+Also compare the outer fan belt in step 24 against a modern V8.
+
+84
+00:05:23.480 --> 00:05:28.160
+Our model loops a simple round rubber O-ring belt from the lower crank pulley
+
+85
+00:05:28.200 --> 00:05:29.220
+up to the cooling fan.
+
+86
+00:05:29.800 --> 00:05:35.480
+A real modern V8 winds one wide multi-ribbed flat rubber belt back and forth
+
+87
+00:05:35.520 --> 00:05:38.680
+like a snake, which is why it's called a serpentine belt,
+
+88
+00:05:38.720 --> 00:05:42.800
+powering the water pump, the 14 volt alternator that charges the battery,
+
+89
+00:05:42.840 --> 00:05:46.780
+the air conditioning compressor, and hydraulic power steering all at once.
+
+90
+00:05:48.110 --> 00:05:50.630
+Woah, freeze right where you are, Thaniel,
+
+91
+00:05:50.670 --> 00:05:52.790
+Griz, Haddie, and James.
+
+92
+00:05:52.830 --> 00:05:57.790
+Open your manual to page P16 for steps 19 and 20 and listen to
+
+93
+00:05:57.830 --> 00:06:00.850
+red alert trap number one of the entire build.
+
+94
+00:06:01.750 --> 00:06:06.590
+In step 19, take the clear plastic front timing cover and attach the fan
+
+95
+00:06:06.630 --> 00:06:11.230
+pulley mount to the front nose using three medium Screw B fasteners.
+
+96
+00:06:11.270 --> 00:06:14.570
+Easy. Now, stop before step 20.
+
+97
+00:06:15.110 --> 00:06:18.790
+Do not bolt the seven-blade cooling fan on yet.
+
+98
+00:06:18.830 --> 00:06:23.030
+Look closely at that little loop of smooth black rubber fan belt drawn around
+
+99
+00:06:23.070 --> 00:06:24.330
+the neck in step 19.
+
+100
+00:06:25.230 --> 00:06:29.230
+Three different YouTube builders bolted the big seven-blade fan on first,
+
+101
+00:06:29.270 --> 00:06:33.150
+screwed the cover onto the engine, and then tried putting the rubber fan belt
+
+102
+00:06:33.190 --> 00:06:38.030
+on, only to discover the small rubber belt cannot stretch or squeeze past
+
+103
+00:06:38.070 --> 00:06:39.210
+the wide fan blades.
+
+104
+00:06:39.630 --> 00:06:42.430
+They had to take the front of the engine back apart.
+
+105
+00:06:42.470 --> 00:06:45.230
+So right now, before touching the fan blades,
+
+106
+00:06:45.270 --> 00:06:49.270
+slip the smooth black rubber fan belt loosely over the fan hub neck so
+
+107
+00:06:49.310 --> 00:06:51.050
+it hangs ready behind the blades.
+
+108
+00:06:51.910 --> 00:06:55.830
+Now, open the special VIP compartment in your parts organizer where we have
+
+109
+00:06:55.870 --> 00:06:58.070
+guarded our one and only Screw A,
+
+110
+00:06:58.110 --> 00:07:00.250
+the screw with the wide built-in washer flange.
+
+111
+00:07:00.850 --> 00:07:04.950
+Set the seven-blade cooling fan onto the hub axle and drive your single flanged
+
+112
+00:07:04.990 --> 00:07:09.070
+Screw A straight in until its shoulder bottoms out snugly.
+
+113
+00:07:09.110 --> 00:07:11.950
+Check that the fan spins freely with a flick of your finger while the
+
+114
+00:07:11.990 --> 00:07:13.810
+wide flange keeps it from wobbling off.
+
+115
+00:07:15.320 --> 00:07:19.000
+With your smooth fan belt safely pre-looped behind the spinning fan,
+
+116
+00:07:19.040 --> 00:07:22.440
+let's breeze through steps 21 through 24.
+
+117
+00:07:22.480 --> 00:07:27.800
+In step 21 on page P16, hold that loose fan belt slightly forward with
+
+118
+00:07:27.840 --> 00:07:30.720
+one finger so it doesn't get pinched behind the cover rim,
+
+119
+00:07:30.760 --> 00:07:34.880
+and guide the clear timing cover straight over the red timing gears and toothed
+
+120
+00:07:34.920 --> 00:07:37.420
+belt onto the block's front locating pins.
+
+121
+00:07:37.920 --> 00:07:42.520
+Press around the perimeter until the seam sits 100% flush against the front
+
+122
+00:07:42.560 --> 00:07:46.560
+of the V-block. Then, in step 22 on page P17,
+
+123
+00:07:46.600 --> 00:07:50.220
+lock the clear cover down with four medium Screw B fasteners.
+
+124
+00:07:50.920 --> 00:07:52.760
+Next, look at step 23.
+
+125
+00:07:52.800 --> 00:07:56.400
+Grab the lower crankshaft pulley, our harmonic balancer.
+
+126
+00:07:56.440 --> 00:07:58.240
+Peek inside its center hole.
+
+127
+00:07:58.280 --> 00:08:00.940
+It has a flat D key molded inside.
+
+128
+00:08:01.280 --> 00:08:05.440
+Line that D-flat up with the D-flat on the lower crankshaft snout protruding
+
+129
+00:08:05.480 --> 00:08:06.760
+through the clear cover.
+
+130
+00:08:06.800 --> 00:08:10.680
+Slide the pulley all the way home and secure its center with one small
+
+131
+00:08:10.720 --> 00:08:11.460
+Screw C.
+
+132
+00:08:11.920 --> 00:08:15.840
+Careful, use small Screw C here, not medium Screw B.
+
+133
+00:08:15.880 --> 00:08:18.680
+Finally, in step 24 on page P18,
+
+134
+00:08:18.720 --> 00:08:22.060
+pull your pre-looped black rubber fan belt gently downward.
+
+135
+00:08:22.240 --> 00:08:25.560
+Hook one edge into the groove of the lower crank pulley and turn the
+
+136
+00:08:25.600 --> 00:08:30.200
+pulley clockwise half a turn, just like rolling a bicycle chain onto a sprocket,
+
+137
+00:08:30.240 --> 00:08:32.700
+until the belt pops cleanly into both grooves.
+
+138
+00:08:33.900 --> 00:08:39.340
+Take 10 seconds right now to spin the lower harmonic balancer clockwise by
+
+139
+00:08:39.380 --> 00:08:44.280
+hand and admire what you and Gramps have built through 24 steps.
+
+140
+00:08:44.900 --> 00:08:47.900
+Through the crystal clear acrylic block, heads,
+
+141
+00:08:47.940 --> 00:08:53.060
+and front cover, you can watch three synchronized mechanical systems working
+
+142
+00:08:53.100 --> 00:08:59.180
+as one team. Deep inside, eight pistons and paired connecting rods pumping
+
+143
+00:08:59.220 --> 00:09:02.400
+up and down on the 90-degree cross-plane crankshaft.
+
+144
+00:09:02.940 --> 00:09:07.860
+Behind the clear front shield, the toothed timing belt driving both overhead
+
+145
+00:09:07.900 --> 00:09:13.960
+camshafts and 16 red seesaw rockers opening 16 spring-loaded valves.
+
+146
+00:09:14.420 --> 00:09:19.140
+And right out front, your smooth accessory belt whirling the seven-blade cooling
+
+147
+00:09:19.180 --> 00:09:23.940
+fan, pinned securely by our golden VIP Screw A.
+
+148
+00:09:23.980 --> 00:09:28.260
+Make sure nothing rubs against the inside of the clear timing cover and every
+
+149
+00:09:28.300 --> 00:09:30.600
+rotation feels smooth and effortless.
+
+150
+00:09:32.030 --> 00:09:35.950
+Look at that seven-blade cooling fan on the front of our V8,
+
+151
+00:09:35.990 --> 00:09:41.270
+and think about the difference between controlled heat and uncontrolled heat.
+
+152
+00:09:41.310 --> 00:09:43.610
+Fire and heat inside an engine aren't bad.
+
+153
+00:09:44.190 --> 00:09:47.590
+In fact, without 4,000 degree combustion fire,
+
+154
+00:09:47.630 --> 00:09:51.230
+a V8 is just a cold chunk of parked metal.
+
+155
+00:09:51.270 --> 00:09:56.590
+When that intense energy is governed inside strong cylinder walls and cooled
+
+156
+00:09:56.630 --> 00:10:00.630
+by a faithful cooling system, it pulls heavy loads up mountains,
+
+157
+00:10:00.670 --> 00:10:04.370
+carries fire trucks to emergencies, and brings families safely home.
+
+158
+00:10:05.070 --> 00:10:09.550
+But what happens the moment an engine loses its cooling and lets heat run
+
+159
+00:10:09.590 --> 00:10:13.230
+wild without restraint? Steam erupts under the hood,
+
+160
+00:10:13.270 --> 00:10:16.910
+aluminum warps, pistons seize solid in their bores,
+
+161
+00:10:16.950 --> 00:10:20.730
+and all that mighty horsepower destroys itself in two minutes.
+
+162
+00:10:21.670 --> 00:10:25.070
+Human passion and anger work the exact same way.
+
+163
+00:10:25.110 --> 00:10:28.030
+Sometimes young people think losing your temper,
+
+164
+00:10:28.070 --> 00:10:31.470
+yelling, slamming a door, firing back an insult,
+
+165
+00:10:31.510 --> 00:10:35.930
+or shoving back when someone wrongs you is a sign of strength and toughness.
+
+166
+00:10:36.550 --> 00:10:40.710
+Listen to what God's word says true strength looks like in King Solomon's
+
+167
+00:10:40.750 --> 00:10:43.830
+book of Proverbs, chapter 16, verse 32.
+
+168
+00:10:43.870 --> 00:10:47.190
+Whoever is slow to anger is better than the mighty,
+
+169
+00:10:47.230 --> 00:10:50.370
+and he who rules his spirit than he who takes a city.
+
+170
+00:10:50.950 --> 00:10:55.630
+In ancient times, conquering a fortified, walled stone city was the ultimate
+
+171
+00:10:55.670 --> 00:10:59.110
+feat of military power, armies, battering rams,
+
+172
+00:10:59.150 --> 00:11:02.550
+and chariots. Yet God says a boy or girl,
+
+173
+00:11:02.590 --> 00:11:07.390
+man or woman, who can govern their own spirit when provoked is stronger in
+
+174
+00:11:07.430 --> 00:11:10.210
+God's eyes than a general who captures a fortress.
+
+175
+00:11:10.770 --> 00:11:15.090
+Why? Because anyone can explode like an overheating radiator,
+
+176
+00:11:15.130 --> 00:11:20.450
+zero strength required. It takes real spirit-led strength to keep your cool
+
+177
+00:11:20.490 --> 00:11:21.130
+under pressure.
+
+178
+00:11:21.650 --> 00:11:26.450
+And Solomon gives us a practical everyday coolant right alongside it in Proverbs
+
+179
+00:11:26.490 --> 00:11:27.810
+chapter 15, verse one.
+
+180
+00:11:27.850 --> 00:11:33.130
+A soft answer turns away wrath, but a harsh word stirs up anger.
+
+181
+00:11:33.690 --> 00:11:39.210
+A harsh, sarcastic word is like pouring gasoline onto glowing coals.
+
+182
+00:11:39.250 --> 00:11:46.330
+A calm, respectful, truthful answer acts just like cool 50/50 antifreeze flowing
+
+183
+00:11:46.370 --> 00:11:51.250
+through hot water jackets, pulling destructive heat right out of an argument
+
+184
+00:11:51.290 --> 00:11:52.510
+before damage is done.
+
+185
+00:11:53.390 --> 00:11:56.150
+Remember, that doesn't mean compromising truth.
+
+186
+00:11:56.190 --> 00:12:00.710
+Jesus himself stood with unshakable courage for God's truth,
+
+187
+00:12:00.750 --> 00:12:04.490
+yet he never sinned or lost control in selfish rage.
+
+188
+00:12:05.110 --> 00:12:11.430
+And Galatians 5:23 tells us self-control is a fruit of God's Holy Spirit in
+
+189
+00:12:11.470 --> 00:12:16.870
+our lives. Thaniel, Griz, Haddie, James, Laila,
+
+190
+00:12:16.910 --> 00:12:21.910
+and Ben, may the Lord make us high horsepower people with cool,
+
+191
+00:12:21.950 --> 00:12:23.330
+self-controlled hearts.
+
+192
+00:12:23.990 --> 00:12:27.590
+Next time in episode seven, 20,000 volts,
+
+193
+00:12:27.630 --> 00:12:31.670
+we wire the distributors, eight glowing LED spark plugs,
+
+194
+00:12:31.710 --> 00:12:35.490
+firing order, exhaust manifolds, and electric drive motor.

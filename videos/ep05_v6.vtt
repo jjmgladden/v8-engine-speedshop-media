@@ -1,0 +1,1005 @@
+WEBVTT
+
+1
+00:00:00.570 --> 00:00:04.170
+Previously, at Gramps' V8 Speed Shop, in episode 4,
+
+2
+00:00:04.210 --> 00:00:10.130
+we discovered how 14.7 PSI of atmospheric pressure shoves fresh air into an
+
+3
+00:00:10.170 --> 00:00:15.130
+overhead valve engine, while stiff coil springs snap 16 poppet valves shut
+
+4
+00:00:15.170 --> 00:00:16.230
+without valve float.
+
+5
+00:00:16.650 --> 00:00:21.170
+Griz explored volumetric efficiency, high-temp Inconel superalloys,
+
+6
+00:00:21.210 --> 00:00:25.610
+and hollow exhaust valves cooled by sloshing liquid metallic sodium,
+
+7
+00:00:25.650 --> 00:00:30.690
+while our eagle eye contrasted top-drop plastic snap valves against real one-piece
+
+8
+00:00:30.730 --> 00:00:34.710
+forged valves, split keepers, and multi-layer steel head gaskets.
+
+9
+00:00:35.210 --> 00:00:38.610
+On the workbench, we untangled springs safely over a towel,
+
+10
+00:00:38.650 --> 00:00:42.170
+bolted heads 4 3 2 1 and 5 6 7 8 down in a
+
+11
+00:00:42.210 --> 00:00:46.690
+center-out X pattern, pre-built both red rocker carriers in step 12,
+
+12
+00:00:46.730 --> 00:00:50.930
+and reflected on Proverbs 4:23 and James chapter 3,
+
+13
+00:00:50.970 --> 00:00:53.310
+guarding our hearts and steering our tongues.
+
+14
+00:00:53.810 --> 00:00:58.930
+Now, what tells all 16 valves the exact microsecond to open and close?
+
+15
+00:00:58.970 --> 00:01:01.190
+Let's install the mechanical brain of our V8.
+
+16
+00:01:02.570 --> 00:01:05.930
+Welcome to episode 5, Thaniel, Griz, Haddie,
+
+17
+00:01:05.970 --> 00:01:07.850
+James, Laila, and Ben.
+
+18
+00:01:07.890 --> 00:01:10.570
+Today, we are tackling manual steps 10,
+
+19
+00:01:10.610 --> 00:01:15.890
+11, and 13 through 18 on pages P12 through P15,
+
+20
+00:01:15.930 --> 00:01:21.090
+assembling both camshafts, locking down our 16 red seesaw rockers,
+
+21
+00:01:21.130 --> 00:01:25.190
+pressing on the red timing gears, and routing the toothed timing belt.
+
+22
+00:01:25.730 --> 00:01:29.210
+Long before silicon computer chips existed under car hoods,
+
+23
+00:01:29.250 --> 00:01:34.450
+engineers invented a mechanical computer carved straight out of hardened steel,
+
+24
+00:01:34.490 --> 00:01:38.590
+the camshaft. Look closely at one gray cam lobe.
+
+25
+00:01:38.670 --> 00:01:40.110
+It's shaped like an egg.
+
+26
+00:01:40.150 --> 00:01:42.790
+While the round backside, called the base circle,
+
+27
+00:01:42.830 --> 00:01:46.750
+glides past the rocker arm, the valve stays sealed shut.
+
+28
+00:01:46.790 --> 00:01:50.670
+Then, the smooth ramp and pointed nose sweep around,
+
+29
+00:01:50.710 --> 00:01:54.790
+pushing the rocker arm to open the valve to a precise depth called lift
+
+30
+00:01:54.830 --> 00:01:57.330
+for an exact number of degrees called duration.
+
+31
+00:01:58.250 --> 00:02:01.070
+Classic American V8s, like Chevrolet Corvettes,
+
+32
+00:02:01.110 --> 00:02:06.550
+trucks, and Dodge Hemis, tuck one single camshaft low inside the center V
+
+33
+00:02:06.590 --> 00:02:10.670
+valley, using 16 steel pushrods to reach up to the rockers,
+
+34
+00:02:10.710 --> 00:02:12.450
+keeping the engine super compact.
+
+35
+00:02:12.990 --> 00:02:18.310
+Modern high-revving V8s, like Ford's 5.0 Mustang Coyote and our Playz V8
+
+36
+00:02:18.350 --> 00:02:22.450
+model, place overhead camshafts right on top of the cylinder heads.
+
+37
+00:02:22.930 --> 00:02:25.170
+And timing is life or death.
+
+38
+00:02:25.210 --> 00:02:29.850
+Most modern cars are interference engines, meaning pistons rise into the exact
+
+39
+00:02:29.890 --> 00:02:32.630
+same space valves occupy moments earlier.
+
+40
+00:02:32.850 --> 00:02:35.330
+If an old timing belt ever snaps on the highway,
+
+41
+00:02:35.370 --> 00:02:39.850
+the camshaft freezes while spinning pistons slam straight into open steel
+
+42
+00:02:39.890 --> 00:02:41.150
+valves. Crunch.
+
+43
+00:02:42.570 --> 00:02:47.150
+Hey Griz! Here is a cool materials chemistry puzzle for everyone.
+
+44
+00:02:47.190 --> 00:02:51.790
+Some engines link their crankshaft and camshaft with a metal timing chain,
+
+45
+00:02:51.830 --> 00:02:54.550
+while other engines, and step 18 of our kit,
+
+46
+00:02:54.590 --> 00:02:57.690
+use a flexible rubber toothed timing belt.
+
+47
+00:02:58.050 --> 00:03:02.750
+Why must a metal chain live sealed inside hot splashing motor oil,
+
+48
+00:03:02.790 --> 00:03:07.390
+while a rubber timing belt must stay bone dry outside the oil?
+
+49
+00:03:07.430 --> 00:03:10.850
+Let's break down three big chemistry words so they make total sense.
+
+50
+00:03:11.470 --> 00:03:14.750
+First, what is an elastomer polymer chain?
+
+51
+00:03:14.790 --> 00:03:19.030
+Polymer just means a super long chain made of thousands of tiny carbon and
+
+52
+00:03:19.070 --> 00:03:21.070
+hydrogen atoms snapped together.
+
+53
+00:03:21.110 --> 00:03:25.630
+And an elastomer is a stretchy rubber polymer coiled up like cooked spaghetti
+
+54
+00:03:25.670 --> 00:03:26.210
+noodles.
+
+55
+00:03:26.570 --> 00:03:28.570
+If you pull on raw uncooked rubber,
+
+56
+00:03:28.610 --> 00:03:32.610
+those spaghetti chains just slide apart and stay stretched out like warm chewing
+
+57
+00:03:32.650 --> 00:03:35.050
+gum, terrible for a timing belt.
+
+58
+00:03:35.090 --> 00:03:38.130
+That brings up word number two, vulcanization,
+
+59
+00:03:38.170 --> 00:03:39.710
+discovered by Charles Goodyear.
+
+60
+00:03:40.210 --> 00:03:42.450
+Chemists heat the rubber with sulfur atoms,
+
+61
+00:03:42.490 --> 00:03:45.410
+which snap in like tiny chemical ladder rungs,
+
+62
+00:03:45.450 --> 00:03:49.410
+tying neighboring spaghetti chains together into a springy cargo net,
+
+63
+00:03:49.450 --> 00:03:52.330
+and reinforce it with non-stretch Kevlar cords.
+
+64
+00:03:52.770 --> 00:03:55.890
+Now the belt can bend around engine gears millions of times,
+
+65
+00:03:55.930 --> 00:04:00.290
+and those sulfur ladder rungs pull every rubber tooth right back into shape.
+
+66
+00:04:00.330 --> 00:04:04.310
+Now word number three, nonpolar hydrocarbon molecules.
+
+67
+00:04:04.970 --> 00:04:08.850
+Water molecules act like tiny magnets with positive and negative ends,
+
+68
+00:04:08.890 --> 00:04:10.930
+so water rolls right off rubber.
+
+69
+00:04:10.970 --> 00:04:15.010
+But motor oil and rubber are both nonpolar hydrocarbons,
+
+70
+00:04:15.050 --> 00:04:18.450
+oily carbon hydrogen chains with zero magnetic charge,
+
+71
+00:04:18.490 --> 00:04:19.630
+so they mix easily.
+
+72
+00:04:20.350 --> 00:04:23.170
+If hot motor oil leaks onto a rubber timing belt,
+
+73
+00:04:23.210 --> 00:04:27.530
+slippery oil molecules soak right in between the rubber chains like melted
+
+74
+00:04:27.570 --> 00:04:31.330
+butter soaking into bread, pushing the chains apart until the rubber teeth
+
+75
+00:04:31.370 --> 00:04:35.130
+swell up fat, turn mushy, and rip right off the spinning gears.
+
+76
+00:04:35.610 --> 00:04:38.250
+A metal timing chain is the exact opposite.
+
+77
+00:04:38.290 --> 00:04:42.290
+Hundreds of steel pins need a constant bath of motor oil so metal never
+
+78
+00:04:42.330 --> 00:04:43.590
+grinds dry against metal.
+
+79
+00:04:45.110 --> 00:04:46.710
+Hold on to your hats, crew.
+
+80
+00:04:46.750 --> 00:04:50.910
+It is time to cash in the junior detective clue we planted back in
+
+81
+00:04:50.950 --> 00:04:53.150
+episodes 1 and 3.
+
+82
+00:04:53.190 --> 00:04:58.030
+Open your manual to step 16 on page P14 and look at the three
+
+83
+00:04:58.070 --> 00:05:00.050
+red toothed timing gears.
+
+84
+00:05:00.390 --> 00:05:04.110
+One gear on the lower crankshaft snout and two gears up top on the
+
+85
+00:05:04.150 --> 00:05:05.950
+left and right camshafts.
+
+86
+00:05:05.990 --> 00:05:08.550
+Remember our unbreakable four-stroke math?
+
+87
+00:05:08.590 --> 00:05:14.350
+In a 720 degree Otto cycle, every valve opens only once for every two
+
+88
+00:05:14.390 --> 00:05:16.050
+full revolutions of the crankshaft.
+
+89
+00:05:16.550 --> 00:05:20.430
+To make a camshaft spin at exactly half the speed of the crankshaft,
+
+90
+00:05:20.470 --> 00:05:24.750
+how big must the upper camshaft gears be compared to the lower crankshaft
+
+91
+00:05:24.790 --> 00:05:26.690
+gear? Twice as big.
+
+92
+00:05:26.930 --> 00:05:31.690
+For example, an 18 tooth crank gear driving two 36 tooth cam gears,
+
+93
+00:05:31.730 --> 00:05:34.290
+a crisp one to two gear reduction.
+
+94
+00:05:34.330 --> 00:05:37.530
+Now, pull those three red gears out of your tray or look right at
+
+95
+00:05:37.570 --> 00:05:39.990
+our step 16 zoom and count the teeth.
+
+96
+00:05:40.370 --> 00:05:43.450
+The lower red crankshaft gear has 17 teeth,
+
+97
+00:05:43.490 --> 00:05:47.690
+and the upper red camshaft gears, they only have 14 teeth.
+
+98
+00:05:47.730 --> 00:05:50.510
+Wait a second. 14 is smaller than 17.
+
+99
+00:05:51.170 --> 00:05:55.370
+Instead of spinning at half speed, our model's camshafts actually spin slightly
+
+100
+00:05:55.410 --> 00:05:57.090
+faster than the crankshaft.
+
+101
+00:05:57.130 --> 00:06:00.210
+Why did the toy engineers break the two to one law?
+
+102
+00:06:00.250 --> 00:06:01.110
+Two reasons.
+
+103
+00:06:01.250 --> 00:06:05.610
+Fitting 34 tooth giant cam gears would have made the clear front cover bulge
+
+104
+00:06:05.650 --> 00:06:10.490
+way out, and spinning the cams faster makes the 16 red rockers dance extra
+
+105
+00:06:10.530 --> 00:06:12.030
+fast when kids press the start button.
+
+106
+00:06:12.530 --> 00:06:14.130
+Give yourselves a high five.
+
+107
+00:06:14.170 --> 00:06:18.890
+Thaniel, Griz, Haddie, and James just proved you know four-stroke gear math
+
+108
+00:06:18.930 --> 00:06:20.670
+better than the factory's own gearbox.
+
+109
+00:06:21.820 --> 00:06:27.260
+Now, let's build steps 10, 11, and 14 on pages P12 and P13 with
+
+110
+00:06:27.300 --> 00:06:32.380
+zero guesswork. First, lay all four metal rods side by side on your mat.
+
+111
+00:06:32.420 --> 00:06:35.100
+You have two shorter smooth round rods,
+
+112
+00:06:35.140 --> 00:06:37.140
+set those aside for the red rocker arms,
+
+113
+00:06:37.180 --> 00:06:41.960
+and two longer D-shaped rods with one flat side like a capital letter D.
+
+114
+00:06:42.500 --> 00:06:44.580
+Why are the camshaft rods D-shaped?
+
+115
+00:06:44.620 --> 00:06:48.900
+Because each gray cam lobe has a matching D-shaped hole that locks onto that
+
+116
+00:06:48.940 --> 00:06:52.340
+flat face so no lobe can ever twist out of time.
+
+117
+00:06:52.380 --> 00:06:57.020
+Second, use a magnifying glass or phone camera to read the tiny raised letters
+
+118
+00:06:57.060 --> 00:06:59.400
+and numbers on all 16 gray lobes.
+
+119
+00:06:59.900 --> 00:07:03.740
+Notice the smooth D rod has no stops on it and no separate loose
+
+120
+00:07:03.780 --> 00:07:07.660
+spacer rings. So, how do we set the exact lobe spacing and the bare
+
+121
+00:07:07.700 --> 00:07:09.800
+shaft ends? Here is the secret.
+
+122
+00:07:10.380 --> 00:07:12.740
+For bank one through four in step 10,
+
+123
+00:07:12.780 --> 00:07:17.020
+slide the eight letter lobes onto your first long D rod in mirror symmetric
+
+124
+00:07:17.060 --> 00:07:20.460
+order, D, A, C, B, B, C,
+
+125
+00:07:20.500 --> 00:07:23.460
+A, D, with every raised letter facing left,
+
+126
+00:07:23.500 --> 00:07:25.040
+just like the page P12 inset.
+
+127
+00:07:25.540 --> 00:07:29.260
+Now, in step 11, lay that D rod straight into the top of cylinder
+
+128
+00:07:29.300 --> 00:07:30.700
+head one through four.
+
+129
+00:07:30.740 --> 00:07:31.740
+Look down at the head.
+
+130
+00:07:31.780 --> 00:07:36.220
+It has four rectangular cylinder windows separated by three molded plastic
+
+131
+00:07:36.260 --> 00:07:37.560
+half-moon bearing walls.
+
+132
+00:07:37.980 --> 00:07:41.260
+Slide the lobes along the D rod into four neat pairs,
+
+133
+00:07:41.300 --> 00:07:44.860
+D and A in window four, C and B in window three,
+
+134
+00:07:44.900 --> 00:07:48.240
+B and C in window two, and A and D in window one.
+
+135
+00:07:48.500 --> 00:07:51.260
+So, each lobe lines up right behind its valve stem,
+
+136
+00:07:51.300 --> 00:07:55.500
+leaving three bare metal shaft gaps resting cleanly inside those three half-moon
+
+137
+00:07:55.540 --> 00:08:00.180
+bearing saddles. Then, center the metal D rod end to end so equal bare
+
+138
+00:08:00.220 --> 00:08:04.220
+D tips stick out both the front wall for step 16's red timing gear
+
+139
+00:08:04.260 --> 00:08:06.760
+and the back wall for step 25's distributor.
+
+140
+00:08:07.400 --> 00:08:10.620
+Finally, in step 14, grab your second bare D rod.
+
+141
+00:08:10.660 --> 00:08:13.140
+Slide numbered lobes one, two, three, four,
+
+142
+00:08:13.180 --> 00:08:17.080
+five, six, seven, eight on in straight order with the numbers facing forward.
+
+143
+00:08:17.140 --> 00:08:20.540
+Drop it onto bank five through eight and space the four pairs across its
+
+144
+00:08:20.580 --> 00:08:23.280
+three half-moon bearing saddles the exact same way.
+
+145
+00:08:24.570 --> 00:08:28.930
+Ready for a magic workbench trick on steps 13 and 15 that saves 10
+
+146
+00:08:28.970 --> 00:08:33.210
+minutes of frustration? Pick up one of the red rocker arm carrier assemblies
+
+147
+00:08:33.250 --> 00:08:35.330
+we pre-built in step 12.
+
+148
+00:08:35.370 --> 00:08:39.090
+On YouTube, almost every builder who held the carrier right side up and tried
+
+149
+00:08:39.130 --> 00:08:43.370
+lowering it onto the cylinder head watched all eight free-pivoting red rockers
+
+150
+00:08:43.410 --> 00:08:47.290
+flop sideways and jam underneath the frame instead of landing on top of the
+
+151
+00:08:47.330 --> 00:08:48.110
+gray cam lobes.
+
+152
+00:08:48.770 --> 00:08:51.810
+Here is the gravity dangle and flip trick.
+
+153
+00:08:51.850 --> 00:08:54.970
+Hold the clear rocker carrier upside down first,
+
+154
+00:08:55.010 --> 00:08:58.630
+so gravity lets all eight red rocker arms dangle straight and neat.
+
+155
+00:08:59.130 --> 00:09:03.410
+Bring it right alongside the camshaft, roll it smoothly over into place onto
+
+156
+00:09:03.450 --> 00:09:07.530
+the cylinder head locating pins, and watch all eight red rocker pads settle
+
+157
+00:09:07.570 --> 00:09:10.630
+right onto their eight gray cam lobes in one clean motion.
+
+158
+00:09:11.430 --> 00:09:14.710
+Inspect all eight rockers through the clear plastic side before touching a
+
+159
+00:09:14.750 --> 00:09:17.390
+screw. Make sure nobody got pinched sideways.
+
+160
+00:09:17.430 --> 00:09:21.670
+Then secure each rocker carrier with six medium Screw B fasteners,
+
+161
+00:09:21.710 --> 00:09:24.510
+12 Screw B total across steps 13 and 15,
+
+162
+00:09:24.550 --> 00:09:28.230
+working from the center screws outward until the camshaft is trapped snugly
+
+163
+00:09:28.270 --> 00:09:30.290
+in its bearings yet spins smoothly.
+
+164
+00:09:31.920 --> 00:09:37.520
+Now, turn to step 16 on page P14 to install our three red-tooth timing
+
+165
+00:09:37.560 --> 00:09:40.640
+gears. Teamwork rule number one.
+
+166
+00:09:40.680 --> 00:09:45.920
+When pressing each upper red cam gear onto the front camshaft D-tip,
+
+167
+00:09:45.960 --> 00:09:50.200
+reach your other hand behind the cylinder head and press your thumb firmly
+
+168
+00:09:50.240 --> 00:09:52.660
+against the rear tip of that metal D-rod.
+
+169
+00:09:53.100 --> 00:09:56.080
+If you push from the front without a thumb bracing the back,
+
+170
+00:09:56.120 --> 00:09:59.920
+the smooth steel rod slides right out the back of the head and dumps
+
+171
+00:09:59.960 --> 00:10:02.200
+your carefully spaced cam lobes.
+
+172
+00:10:02.240 --> 00:10:06.760
+Rotate the red gear slightly until its internal D-flat lines up and slides
+
+173
+00:10:06.800 --> 00:10:07.020
+home.
+
+174
+00:10:07.600 --> 00:10:10.000
+And remember builder CJ Holmes's tip.
+
+175
+00:10:10.040 --> 00:10:13.240
+If a front cam gear ever slips off easily while running,
+
+176
+00:10:13.280 --> 00:10:17.440
+an adult can touch a tiny pinpoint drop of super glue right on the
+
+177
+00:10:17.480 --> 00:10:20.780
+metal tip, keeping glue far away from the clear plastic bearing.
+
+178
+00:10:21.520 --> 00:10:25.600
+Next, look at steps 17 and 18 on page P15.
+
+179
+00:10:25.640 --> 00:10:27.600
+On the front of the clear V-block,
+
+180
+00:10:27.640 --> 00:10:32.620
+four clear plastic pegs stick straight forward in a V pattern above the crankshaft.
+
+181
+00:10:32.960 --> 00:10:36.200
+Lower left peg one, upper left valley peg two,
+
+182
+00:10:36.240 --> 00:10:39.920
+upper right valley peg three, and lower right peg four.
+
+183
+00:10:39.960 --> 00:10:45.280
+In step 17, four small red idler wheels simply push straight onto those four
+
+184
+00:10:45.320 --> 00:10:47.300
+clear pegs, no screws needed.
+
+185
+00:10:47.500 --> 00:10:51.520
+And here is builder Vic's one idler off trick for step 18.
+
+186
+00:10:51.560 --> 00:10:54.680
+Push only three red idler wheels onto pegs one,
+
+187
+00:10:54.720 --> 00:10:58.380
+two, and four first, leaving upper right peg three bare.
+
+188
+00:10:59.080 --> 00:11:03.040
+Loop the black tooth belt easily under the lower crank gear and up over
+
+189
+00:11:03.080 --> 00:11:05.480
+both upper cam gears with plenty of slack.
+
+190
+00:11:05.520 --> 00:11:09.600
+Then, slide that fourth red idler wheel onto bare peg three,
+
+191
+00:11:09.640 --> 00:11:12.840
+pressing the smooth back of the belt downward into a crisp,
+
+192
+00:11:12.880 --> 00:11:13.580
+taut V.
+
+193
+00:11:14.200 --> 00:11:18.080
+Hold one fingertip lightly in front of the push-on idlers while you hand-spin
+
+194
+00:11:18.120 --> 00:11:22.320
+the crank two full turns until episode six's clear front cover locks them
+
+195
+00:11:22.360 --> 00:11:22.580
+in.
+
+196
+00:11:23.100 --> 00:11:26.360
+And check out how real pro mechanics verify a timing belt,
+
+197
+00:11:26.400 --> 00:11:31.520
+aligning stamped factory TDC triangles on every gear and dotting belt teeth
+
+198
+00:11:31.560 --> 00:11:36.240
+with White-Out paint as all 16 red rockers and valves ripple in a mechanical
+
+199
+00:11:36.280 --> 00:11:36.740
+symphony.
+
+200
+00:11:38.030 --> 00:11:42.470
+Think back for a moment to our big step 16 detective discovery today.
+
+201
+00:11:42.510 --> 00:11:47.070
+When the toy factory put 17 teeth on the crank gear and 14 teeth
+
+202
+00:11:47.110 --> 00:11:50.990
+on the cam gears instead of a true one to two ratio on a
+
+203
+00:11:51.030 --> 00:11:53.970
+plastic tabletop toy, it looked close enough.
+
+204
+00:11:54.230 --> 00:11:58.350
+The belt still went around and the red rockers still moved up and down.
+
+205
+00:11:58.390 --> 00:12:02.350
+But if you built a real metal car engine by close enough instead of
+
+206
+00:12:02.390 --> 00:12:04.910
+the true two to one engineering standard,
+
+207
+00:12:04.950 --> 00:12:08.510
+the intake and exhaust valves would open at the wrong strokes,
+
+208
+00:12:08.550 --> 00:12:12.870
+fire would backfire out the intake, and pistons would smash straight into
+
+209
+00:12:12.910 --> 00:12:13.690
+open valves.
+
+210
+00:12:14.210 --> 00:12:17.410
+Reality doesn't bend to close enough.
+
+211
+00:12:17.450 --> 00:12:20.610
+Around 760 BC in the Old Testament,
+
+212
+00:12:20.650 --> 00:12:23.010
+the northern kingdom of Israel was wealthy,
+
+213
+00:12:23.050 --> 00:12:27.530
+busy, and confident, comparing themselves to neighboring nations and deciding
+
+214
+00:12:27.570 --> 00:12:29.910
+their morals and worship were close enough.
+
+215
+00:12:30.490 --> 00:12:34.970
+So the Lord gave his prophet Amos an unforgettable builder's vision in Amos
+
+216
+00:12:35.010 --> 00:12:37.730
+chapter 7 verses 7 and 8.
+
+217
+00:12:37.770 --> 00:12:39.210
+This is what he showed me.
+
+218
+00:12:39.250 --> 00:12:43.010
+Behold, the Lord was standing beside a wall built with a plumb line,
+
+219
+00:12:43.050 --> 00:12:44.430
+with a plumb line in his hand.
+
+220
+00:12:45.010 --> 00:12:46.530
+And the Lord said to me, Amos,
+
+221
+00:12:46.570 --> 00:12:47.730
+what do you see?
+
+222
+00:12:47.770 --> 00:12:49.650
+And I said, a plumb line.
+
+223
+00:12:49.690 --> 00:12:53.050
+Then the Lord said, behold, I am setting a plumb line in the midst
+
+224
+00:12:53.090 --> 00:12:54.190
+of my people Israel.
+
+225
+00:12:55.470 --> 00:12:57.990
+Do you know what a builder's plumb line is?
+
+226
+00:12:58.030 --> 00:13:01.670
+It's a heavy brass weight hanging freely on a string.
+
+227
+00:13:01.710 --> 00:13:04.710
+Because gravity pulls straight toward the center of the earth,
+
+228
+00:13:04.750 --> 00:13:07.550
+a plumb line never lies, never flatters,
+
+229
+00:13:07.590 --> 00:13:09.290
+and never shifts with fashion.
+
+230
+00:13:09.750 --> 00:13:13.310
+If two stone walls both lean 10 degrees to the left,
+
+231
+00:13:13.350 --> 00:13:17.790
+comparing one crooked wall to the next crooked wall makes them look fine until
+
+232
+00:13:17.830 --> 00:13:19.910
+you hold the plumb line beside them,
+
+233
+00:13:19.950 --> 00:13:21.650
+before the leaning wall collapses.
+
+234
+00:13:22.390 --> 00:13:26.350
+In our world today, lots of voices tell kids and adults to measure right
+
+235
+00:13:26.390 --> 00:13:29.150
+and wrong by what everyone else is doing.
+
+236
+00:13:29.190 --> 00:13:33.310
+Close enough. Instead, God has given us his true,
+
+237
+00:13:33.350 --> 00:13:37.730
+unchanging plumb line in holy scripture, fulfilled in Jesus Christ.
+
+238
+00:13:38.410 --> 00:13:42.450
+Listen to how the Apostle Paul encouraged his young coworker Timothy in 2
+
+239
+00:13:42.490 --> 00:13:45.090
+Timothy chapter 2 verse 15.
+
+240
+00:13:45.130 --> 00:13:48.930
+Do your best to present yourself to God as one approved,
+
+241
+00:13:48.970 --> 00:13:51.370
+a worker who has no need to be ashamed,
+
+242
+00:13:51.410 --> 00:13:53.710
+rightly handling the word of truth.
+
+243
+00:13:54.250 --> 00:13:58.850
+In the original Greek, rightly handling literally pictures a master craftsman
+
+244
+00:13:58.890 --> 00:14:01.130
+cutting a straight, true line.
+
+245
+00:14:01.170 --> 00:14:03.610
+Never twisting God's word out of context,
+
+246
+00:14:03.650 --> 00:14:06.710
+but studying it honestly and living by it faithfully.
+
+247
+00:14:07.250 --> 00:14:11.090
+Thaniel, Griz, Haddie, James, Laila, and Ben,
+
+248
+00:14:11.130 --> 00:14:14.610
+whether you are timing a V8 engine or building your life,
+
+249
+00:14:14.650 --> 00:14:16.710
+measure by God's true plumb line.
+
+250
+00:14:17.210 --> 00:14:22.170
+Next time in episode 6, bring out our guarded golden VIP Screw A.
+
+251
+00:14:22.210 --> 00:14:24.830
+We are building the cooling fan and harmonic balancer.

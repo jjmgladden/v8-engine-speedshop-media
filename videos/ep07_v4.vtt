@@ -1,0 +1,825 @@
+WEBVTT
+
+1
+00:00:00.570 --> 00:00:04.610
+Previously at Gramps' V8 Speed Shop: In episode 6,
+
+2
+00:00:04.650 --> 00:00:07.850
+Griz explored the second law of thermodynamics,
+
+3
+00:00:07.890 --> 00:00:12.090
+the rule of thirds, where two-thirds of fuel energy turns into exhaust and
+
+4
+00:00:12.130 --> 00:00:16.070
+cylinder heat, and 50/50 ethylene glycol coolant chemistry.
+
+5
+00:00:16.530 --> 00:00:19.650
+We traced liquid water jackets, wax thermostats,
+
+6
+00:00:19.690 --> 00:00:24.730
+radiators, and torsional crankshaft shock waves soaked up by a heavy harmonic
+
+7
+00:00:24.770 --> 00:00:29.130
+balancer, learned our garage detective plastic versus aluminum timing cover
+
+8
+00:00:29.170 --> 00:00:33.810
+rule, and dodged red alert trap number one by pre-looping the black fan belt
+
+9
+00:00:33.850 --> 00:00:38.390
+before driving our single wide-flanged VIP Screw A in step 20.
+
+10
+00:00:38.990 --> 00:00:44.310
+We closed steps 21 through 24 with Proverbs 16:32 and 15:1,
+
+11
+00:00:44.350 --> 00:00:47.310
+ruling our spirits with cool self-control.
+
+12
+00:00:47.350 --> 00:00:52.510
+Now, how does a 12-volt battery unleash 20,000-volt lightning bolts in exact
+
+13
+00:00:52.550 --> 00:00:53.430
+V8 rhythm?
+
+14
+00:00:53.710 --> 00:00:55.890
+Let's wire steps 25 through 35.
+
+15
+00:00:57.110 --> 00:01:00.070
+Welcome to episode 7, Thaniel, Griz, Haddie,
+
+16
+00:01:00.110 --> 00:01:02.030
+James, Laila, and Ben.
+
+17
+00:01:02.070 --> 00:01:05.390
+Today is a massive 11-step build section,
+
+18
+00:01:05.430 --> 00:01:10.290
+manual steps 25 through 35 on pages P18 through P23.
+
+19
+00:01:10.830 --> 00:01:14.190
+Rear distributors, eight glowing LED spark plugs,
+
+20
+00:01:14.230 --> 00:01:18.150
+the electric drive motor, silver four-in-one exhaust manifolds,
+
+21
+00:01:18.190 --> 00:01:20.710
+and crystal clear rocker covers.
+
+22
+00:01:20.750 --> 00:01:23.130
+First, Griz, solve this physics puzzle with me.
+
+23
+00:01:23.470 --> 00:01:26.190
+A car battery only puts out 12 volts,
+
+24
+00:01:26.230 --> 00:01:27.310
+barely enough to tingle.
+
+25
+00:01:27.350 --> 00:01:31.470
+An ordinary compressed cylinder air is an electrical insulator.
+
+26
+00:01:31.510 --> 00:01:36.390
+It takes over 20,000 volts to force electricity to jump a spark plug's tiny
+
+27
+00:01:36.430 --> 00:01:38.890
+metal gap under 10 to 1 compression.
+
+28
+00:01:39.130 --> 00:01:42.530
+How does a car turn 12 volts into 20,000 volts?
+
+29
+00:01:42.570 --> 00:01:45.890
+Three brilliant stages of chemistry and electromagnetism.
+
+30
+00:01:45.930 --> 00:01:49.910
+Stage one, electrochemistry inside a 12-volt lead-acid battery.
+
+31
+00:01:50.490 --> 00:01:54.410
+Six 2-volt cells sit side by side in sulfuric acid,
+
+32
+00:01:54.450 --> 00:02:00.050
+H₂SO₄, running a reversible redox reaction between gray sponge lead plates
+
+33
+00:02:00.090 --> 00:02:04.350
+and dark brown lead dioxide plates to pump massive electron current.
+
+34
+00:02:04.730 --> 00:02:09.010
+Stage two, Michael Faraday's electromagnetic induction inside the ignition
+
+35
+00:02:09.050 --> 00:02:14.130
+coil. 12-volt current flows through about a hundred thick primary copper turns
+
+36
+00:02:14.170 --> 00:02:17.790
+wrapped around an iron core, building a strong magnetic field.
+
+37
+00:02:18.070 --> 00:02:21.430
+At the exact firing instant, a switch snaps open,
+
+38
+00:02:21.470 --> 00:02:26.950
+collapsing that magnetic field across 20,000 hair-thin secondary copper windings
+
+39
+00:02:26.990 --> 00:02:30.130
+and multiplying voltage past 25,000 volts.
+
+40
+00:02:30.590 --> 00:02:33.990
+Stage three, dielectric breakdown and plasma.
+
+41
+00:02:34.030 --> 00:02:38.310
+That voltage spike rips electrons right off nitrogen and oxygen molecules
+
+42
+00:02:38.350 --> 00:02:43.670
+across the plug gap, creating a glowing 10,000-degree bolt of ionized fourth
+
+43
+00:02:43.710 --> 00:02:45.690
+state matter, spark plasma.
+
+44
+00:02:47.420 --> 00:02:51.620
+Now, timing that lightning bolt takes split millisecond precision.
+
+45
+00:02:51.660 --> 00:02:55.300
+Even compressed fuel and air don't explode instantaneously.
+
+46
+00:02:55.340 --> 00:02:59.660
+The flame front takes about 2,000ths of a second to race across the piston
+
+47
+00:02:59.700 --> 00:03:00.160
+crown.
+
+48
+00:03:00.540 --> 00:03:05.980
+So, at highway RPM, the computer or distributor actually fires the spark 10
+
+49
+00:03:06.020 --> 00:03:09.140
+to 35 degrees before top dead center,
+
+50
+00:03:09.180 --> 00:03:14.180
+called spark advance, so peak pressure slams the piston right after it crosses
+
+51
+00:03:14.220 --> 00:03:14.640
+the top.
+
+52
+00:03:15.220 --> 00:03:19.500
+Classic V8s used a spinning rotor inside a round cap called a distributor,
+
+53
+00:03:19.540 --> 00:03:22.500
+just like the two rear units in step 25,
+
+54
+00:03:22.540 --> 00:03:27.500
+while modern V8s mount eight separate computer-controlled coil-on-plug packs
+
+55
+00:03:27.540 --> 00:03:29.000
+right over each spark plug.
+
+56
+00:03:29.680 --> 00:03:33.440
+And how do you get a sleeping V8 spinning in the first place?
+
+57
+00:03:33.480 --> 00:03:37.560
+Before 1912, drivers had to stand in front of the bumper and yank an
+
+58
+00:03:37.600 --> 00:03:40.400
+iron hand crank, and if the engine kicked backward,
+
+59
+00:03:40.440 --> 00:03:42.060
+it could break your thumb or wrist.
+
+60
+00:03:42.700 --> 00:03:46.800
+Then American inventor Charles Kettering introduced the electric starter motor
+
+61
+00:03:46.840 --> 00:03:48.600
+on the 1912 Cadillac.
+
+62
+00:03:48.640 --> 00:03:52.800
+When you turn the key, a small Bendix pinion gear slides out to spin
+
+63
+00:03:52.840 --> 00:03:55.860
+the big flywheel ring gear for just one and a half seconds.
+
+64
+00:03:56.200 --> 00:03:58.480
+And the instant the cylinders fire on their own,
+
+65
+00:03:58.520 --> 00:04:01.240
+that starter gear retracts out of the way.
+
+66
+00:04:01.280 --> 00:04:06.880
+Finally, listen to why an American cross-plane V8 has that famous deep muscle
+
+67
+00:04:06.920 --> 00:04:07.700
+car burble.
+
+68
+00:04:08.280 --> 00:04:14.840
+A classic V8 fires in sequence 1-8-4-3-6-5-7-2,
+
+69
+00:04:14.880 --> 00:04:19.160
+jumping back and forth across left and right banks with one fascinating cadence
+
+70
+00:04:19.200 --> 00:04:23.300
+pair on each side that gives a V8 its unmistakable heartbeat.
+
+71
+00:04:24.650 --> 00:04:29.970
+Switch on your engineer's eagle eye because steps 25 through 33 have three
+
+72
+00:04:30.010 --> 00:04:33.090
+fun model versus real world catches.
+
+73
+00:04:33.130 --> 00:04:38.570
+Catch number one. In step 25, our model's two rear LED distributor switches
+
+74
+00:04:38.610 --> 00:04:42.190
+bolt straight onto the back ends of our two overhead camshafts.
+
+75
+00:04:42.610 --> 00:04:47.370
+Remember from episode 5 that our toy camshaft gears have 14 teeth driven by
+
+76
+00:04:47.410 --> 00:04:51.570
+a 17 tooth crank gear instead of spinning at true half speed.
+
+77
+00:04:51.610 --> 00:04:54.130
+Because of that non two to one gear ratio,
+
+78
+00:04:54.170 --> 00:04:56.810
+when we fire up the lights in the dark next episode,
+
+79
+00:04:56.850 --> 00:05:01.250
+sharp-eyed detectives like Thaniel and Haddie will spot some red LEDs flashing
+
+80
+00:05:01.290 --> 00:05:03.950
+near bottom dead center as well as top dead center.
+
+81
+00:05:04.850 --> 00:05:08.970
+Catch number two. In step 27, the gray electric motor on the back of
+
+82
+00:05:09.010 --> 00:05:13.210
+our kit stays permanently meshed with the rear crankshaft gear to spin our
+
+83
+00:05:13.250 --> 00:05:18.250
+transparent V8 continuously, simulating combustion power rather than sliding
+
+84
+00:05:18.290 --> 00:05:21.470
+back out after one second like Charles Kettering's real starter.
+
+85
+00:05:22.150 --> 00:05:23.570
+And catch number three.
+
+86
+00:05:23.610 --> 00:05:28.050
+Look at steps 31 through 33 where the manual tucks the spark plug wires
+
+87
+00:05:28.090 --> 00:05:30.990
+neatly underneath the silver exhaust manifolds.
+
+88
+00:05:31.290 --> 00:05:34.410
+On a cool plastic model, that keeps the wires super tidy,
+
+89
+00:05:34.450 --> 00:05:40.030
+but on a real V8, cast iron exhaust manifolds glow past 1,000 degrees Fahrenheit.
+
+90
+00:05:40.530 --> 00:05:44.450
+Tucking rubber wires directly against real exhaust pipes without ceramic heat
+
+91
+00:05:44.490 --> 00:05:48.350
+boots would melt the insulation in 30 seconds and short the sparks out.
+
+92
+00:05:49.530 --> 00:05:54.610
+Alright crew, open your manual to page P18 for steps 25 and 26 and
+
+93
+00:05:54.650 --> 00:05:58.610
+get ready for a huge workflow upgrade from our YouTube builders.
+
+94
+00:05:58.650 --> 00:06:03.210
+In step 25, take the two rear distributor assemblies and slide them onto the
+
+95
+00:06:03.250 --> 00:06:07.670
+rear D-shaped camshaft tips sticking out the back of both cylinder heads.
+
+96
+00:06:07.890 --> 00:06:11.170
+Don't force them. If a D-hole doesn't line up right away,
+
+97
+00:06:11.210 --> 00:06:14.730
+gently turn the front cooling fan with your other hand until you feel the
+
+98
+00:06:14.770 --> 00:06:16.770
+rear D-shaft click straight home.
+
+99
+00:06:16.810 --> 00:06:19.370
+Then drive four medium Screw B fasteners,
+
+100
+00:06:19.410 --> 00:06:20.530
+two per distributor.
+
+101
+00:06:21.050 --> 00:06:26.330
+In step 26 on page P19, press the round rear spur gear firmly onto
+
+102
+00:06:26.370 --> 00:06:28.210
+the rear stub of the crankshaft.
+
+103
+00:06:28.250 --> 00:06:31.110
+Now stop right there and do our smart workflow swap.
+
+104
+00:06:31.530 --> 00:06:36.210
+In the printed booklet, steps 27 and 28 bolt the bulky gray electric motor
+
+105
+00:06:36.250 --> 00:06:39.730
+onto the back of the block before plugging in the eight spark plug wires
+
+106
+00:06:39.770 --> 00:06:44.190
+in steps 29 and 30, which makes reaching the rear plug holes super cramped.
+
+107
+00:06:44.650 --> 00:06:49.690
+Instead, jump straight to steps 29 and 30 on pages P20 and P21 first
+
+108
+00:06:49.730 --> 00:06:51.730
+while the back of the block is wide open.
+
+109
+00:06:51.770 --> 00:06:55.650
+Notice the eight LED wires on each harness are graduated in length,
+
+110
+00:06:55.690 --> 00:06:57.230
+just like real spark plug wires.
+
+111
+00:06:57.490 --> 00:07:00.730
+Route the shortest wires to the rear cylinders nearest the distributor,
+
+112
+00:07:00.770 --> 00:07:04.850
+cylinders one and five, and walk progressively longer wires forward to cylinders
+
+113
+00:07:04.890 --> 00:07:09.010
+four and eight. Press each blue LED boot firmly all the way into its
+
+114
+00:07:09.050 --> 00:07:10.030
+cylinder head socket.
+
+115
+00:07:10.290 --> 00:07:11.890
+And once a blue boot is seated,
+
+116
+00:07:11.930 --> 00:07:13.670
+never yank it back out by the thin wire.
+
+117
+00:07:15.070 --> 00:07:19.110
+See how easy plugging in all eight LED boots was with nothing blocking your
+
+118
+00:07:19.150 --> 00:07:25.230
+hands? Now, flip back one page to step 27 on page P19 to mount
+
+119
+00:07:25.270 --> 00:07:27.530
+our gray rear electric drive motor.
+
+120
+00:07:28.350 --> 00:07:32.590
+Guide the motor's output gear smoothly against the rear crankshaft spur gear
+
+121
+00:07:32.630 --> 00:07:36.870
+from step 26 until the three mounting posts seat flat against the back of
+
+122
+00:07:36.910 --> 00:07:42.370
+the V-block. Drive three medium Screw B fasteners evenly until finger snug.
+
+123
+00:07:42.670 --> 00:07:47.070
+Do not overcrank them so the plastic gearbox stays aligned and quiet.
+
+124
+00:07:47.110 --> 00:07:52.090
+Next, grab the black rear motor housing cap for step 28 on page P20.
+
+125
+00:07:52.470 --> 00:07:56.070
+Check one critical orientation detail before driving its screws.
+
+126
+00:07:56.110 --> 00:07:59.950
+Look for the little U-shaped wire exit notch on the rim of that black
+
+127
+00:07:59.990 --> 00:08:04.150
+cover. Make sure that wire notch points straight down toward the blue display
+
+128
+00:08:04.190 --> 00:08:08.430
+stand so the motor's power cable exits cleanly downward without getting pinched
+
+129
+00:08:08.470 --> 00:08:09.810
+against the sharp plastic edge.
+
+130
+00:08:10.030 --> 00:08:13.650
+Then, lock the black cover on with two medium Screw B fasteners.
+
+131
+00:08:15.270 --> 00:08:21.430
+Now, turn to pages P21 through P23 to finish steps 31 through 35.
+
+132
+00:08:21.470 --> 00:08:28.190
+In steps 31, 32, and 33, we install the two silver four-into-one exhaust manifolds
+
+133
+00:08:28.230 --> 00:08:30.850
+along the outer flanks of both cylinder heads.
+
+134
+00:08:31.230 --> 00:08:34.630
+Notice the left and right manifolds are mirror images.
+
+135
+00:08:34.670 --> 00:08:38.950
+Match the swept-back collector pipe orientation to the manual drawings.
+
+136
+00:08:38.990 --> 00:08:43.510
+Gently gather the four LED spark wires on each bank into the recessed wire
+
+137
+00:08:43.550 --> 00:08:47.810
+trough using your fingertip or the smooth rounded handle of a plastic tool.
+
+138
+00:08:48.310 --> 00:08:50.870
+Never jab wires with a sharp metal tip,
+
+139
+00:08:50.910 --> 00:08:53.190
+so no wire sits across a screw post,
+
+140
+00:08:53.230 --> 00:08:57.790
+and secure both exhaust manifolds with eight medium Screw B fasteners,
+
+141
+00:08:57.830 --> 00:08:58.730
+four per bank.
+
+142
+00:08:59.730 --> 00:09:04.170
+Finally, look closely at the fastener callout in steps 34 and 35 for our
+
+143
+00:09:04.210 --> 00:09:08.090
+two crystal clear rocker covers, also called valve covers.
+
+144
+00:09:08.130 --> 00:09:13.010
+Fastener alert: put your medium Screw B pile down and reach into your small
+
+145
+00:09:13.050 --> 00:09:14.470
+Screw C compartment.
+
+146
+00:09:15.010 --> 00:09:18.690
+Each clear rocker cover uses six small Screw C fasteners,
+
+147
+00:09:18.730 --> 00:09:20.810
+12 small Screw C total.
+
+148
+00:09:20.850 --> 00:09:24.810
+If you force a thicker Screw B into those delicate clear cover ears,
+
+149
+00:09:24.850 --> 00:09:26.150
+you can split the acrylic.
+
+150
+00:09:26.850 --> 00:09:31.410
+Seat each clear cover over its red seesaw rockers and snug all 12 small
+
+151
+00:09:31.450 --> 00:09:34.710
+Screw C gently, just until the flange kisses the cover.
+
+152
+00:09:36.070 --> 00:09:40.710
+Step back and look at our V8 sitting on the workbench right now.
+
+153
+00:09:40.750 --> 00:09:46.510
+More than 260 separate pieces assembled across 35 steps.
+
+154
+00:09:46.550 --> 00:09:50.370
+Think about how wildly different all those parts are from one another.
+
+155
+00:09:50.870 --> 00:09:53.790
+Some parts are big, heavy, and dramatic,
+
+156
+00:09:53.830 --> 00:09:56.670
+like the spinning seven-blade fan out front,
+
+157
+00:09:56.710 --> 00:10:01.770
+the muscular 90-degree crankshaft, or the gleaming silver exhaust pipes.
+
+158
+00:10:02.230 --> 00:10:07.190
+Other parts are tiny and quiet, like a 3-millimeter Screw C,
+
+159
+00:10:07.230 --> 00:10:12.590
+a hidden rubber belt tooth, or a tiny LED spark tip tucked inside a
+
+160
+00:10:12.630 --> 00:10:13.410
+cylinder head.
+
+161
+00:10:14.190 --> 00:10:18.390
+Imagine what would happen if the parts of a real V8 started acting proud
+
+162
+00:10:18.430 --> 00:10:20.190
+or jealous of each other.
+
+163
+00:10:20.230 --> 00:10:24.710
+Suppose the big forged crankshaft puffed out its chest and told a little spark
+
+164
+00:10:24.750 --> 00:10:27.250
+plug, Look how big and strong I am.
+
+165
+00:10:27.550 --> 00:10:30.750
+I don't need a tiny 2-ounce plug like you.
+
+166
+00:10:30.790 --> 00:10:33.430
+The instant that spark plug stopped firing,
+
+167
+00:10:33.470 --> 00:10:36.470
+the mighty crankshaft couldn't turn a single inch.
+
+168
+00:10:36.510 --> 00:10:40.390
+Or suppose a thin copper ignition wire sighed and said,
+
+169
+00:10:40.430 --> 00:10:43.570
+Nobody notices me like the shiny chrome exhaust headers.
+
+170
+00:10:43.710 --> 00:10:45.950
+I guess I don't belong on this engine.
+
+171
+00:10:45.990 --> 00:10:50.230
+Pull one wire loose and instantly the whole V8 shakes,
+
+172
+00:10:50.270 --> 00:10:52.470
+stumbles, and loses power.
+
+173
+00:10:52.510 --> 00:10:56.270
+In the first century, the Christians in the Greek city of Corinth had fallen
+
+174
+00:10:56.310 --> 00:10:57.690
+into that exact trap.
+
+175
+00:10:58.130 --> 00:11:01.370
+Some believers were bragging about flashy public gifts,
+
+176
+00:11:01.410 --> 00:11:05.930
+while others with quiet behind-the-scenes gifts felt unimportant.
+
+177
+00:11:05.970 --> 00:11:10.330
+Listen to how the Apostle Paul answered them in 1 Corinthians chapter 12 verses
+
+178
+00:11:10.370 --> 00:11:14.990
+14 through 22, comparing Christ's people to the parts of a living body.
+
+179
+00:11:15.650 --> 00:11:18.330
+For the body does not consist of one member,
+
+180
+00:11:18.370 --> 00:11:20.890
+but of many. If the foot should say,
+
+181
+00:11:20.930 --> 00:11:24.210
+because I am not a hand, I do not belong to the body,
+
+182
+00:11:24.250 --> 00:11:26.550
+that would not make it any less a part of the body.
+
+183
+00:11:27.050 --> 00:11:29.850
+And if the ear should say, because I am not an eye,
+
+184
+00:11:29.890 --> 00:11:31.730
+I do not belong to the body,
+
+185
+00:11:31.770 --> 00:11:34.930
+that would not make it any less a part of the body.
+
+186
+00:11:34.970 --> 00:11:37.570
+If the whole body were an eye,
+
+187
+00:11:37.610 --> 00:11:39.710
+where would be the sense of hearing?
+
+188
+00:11:39.870 --> 00:11:44.110
+But as it is, God arranged the members in the body,
+
+189
+00:11:44.150 --> 00:11:46.590
+each one of them as he chose.
+
+190
+00:11:46.630 --> 00:11:48.630
+The eye cannot say to the hand,
+
+191
+00:11:48.670 --> 00:11:51.950
+I have no need of you, nor again the head to the feet,
+
+192
+00:11:51.990 --> 00:11:53.130
+I have no need of you.
+
+193
+00:11:53.710 --> 00:11:57.830
+On the contrary, the parts of the body that seem to be weaker are
+
+194
+00:11:57.870 --> 00:12:01.550
+indispensable. Look around our own family crew.
+
+195
+00:12:01.590 --> 00:12:05.990
+Griz, Haddie, Thaniel, James, Laila, Ben, Mom,
+
+196
+00:12:06.030 --> 00:12:06.970
+Dad, and Gramps.
+
+197
+00:12:07.470 --> 00:12:12.550
+God didn't stamp us all out of one identical mold like eight identical pistons.
+
+198
+00:12:12.590 --> 00:12:15.430
+He gave one an analytical love for chemistry,
+
+199
+00:12:15.470 --> 00:12:19.190
+another mechanical hands, another artistic creativity,
+
+200
+00:12:19.230 --> 00:12:22.650
+athletic energy, compassion, or joyful encouragement.
+
+201
+00:12:23.390 --> 00:12:25.910
+In a family and in Christ's church,
+
+202
+00:12:25.950 --> 00:12:29.790
+there is zero room for bragging and zero reason to wish you were somebody
+
+203
+00:12:29.830 --> 00:12:33.930
+else. Every part placed by God is indispensable.
+
+204
+00:12:34.670 --> 00:12:37.910
+Get ready for our grand finale, episode 8.
+
+205
+00:12:37.950 --> 00:12:40.950
+Motor oil chemistry, torque versus horsepower,
+
+206
+00:12:40.990 --> 00:12:44.850
+smart builder upgrades, and our lights out first V8 startup.

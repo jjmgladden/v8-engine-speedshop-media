@@ -1,0 +1,897 @@
+WEBVTT
+
+1
+00:00:00.850 --> 00:00:04.850
+Previously at Gramps' V8 speed shop: In episode 7,
+
+2
+00:00:04.890 --> 00:00:10.010
+Griz traced how 12-volt lead-acid battery redox chemistry steps up through
+
+3
+00:00:10.050 --> 00:00:16.050
+Michael Faraday's 20,000-turn ignition coil into glowing 10,000-degree spark
+
+4
+00:00:16.090 --> 00:00:16.590
+plasma.
+
+5
+00:00:17.010 --> 00:00:22.130
+We explored spark advance, Charles Kettering's 1912 Cadillac electric starter,
+
+6
+00:00:22.170 --> 00:00:27.030
+and the classic 1-8-4-3-6-5-7-2 V8 firing order.
+
+7
+00:00:27.490 --> 00:00:32.850
+Using our smart workflow swap, we plugged all eight graduated LED spark wires
+
+8
+00:00:32.890 --> 00:00:37.730
+into the heads before mounting the rear gray drive motor and downward-notched
+
+9
+00:00:37.770 --> 00:00:38.510
+black cover.
+
+10
+00:00:38.970 --> 00:00:43.250
+Bolted on both silver exhaust manifolds, secured our clear rocker covers with
+
+11
+00:00:43.290 --> 00:00:47.850
+12 small Screw C, and celebrated 1 Corinthians chapter 12,
+
+12
+00:00:47.890 --> 00:00:51.350
+every distinct part working together in humble harmony.
+
+13
+00:00:51.890 --> 00:00:55.330
+Now, welcome to episode 8, our grand finale.
+
+14
+00:00:55.370 --> 00:00:59.290
+Let's finish steps 36 through 41, dim the shop lights,
+
+15
+00:00:59.330 --> 00:01:01.030
+and fire up our V8.
+
+16
+00:01:02.280 --> 00:01:05.160
+Welcome to our series finale, episode 8,
+
+17
+00:01:05.200 --> 00:01:09.240
+Thaniel, Griz, Haddie, James, Laila, and Ben.
+
+18
+00:01:09.280 --> 00:01:13.840
+Look right down into the open 90 degree valley between our two cylinder heads
+
+19
+00:01:13.880 --> 00:01:17.600
+that set our canyon is where steps 40 and 41 sit,
+
+20
+00:01:17.640 --> 00:01:21.100
+the intake manifold and bright red air intake cover.
+
+21
+00:01:21.600 --> 00:01:25.320
+Every breath of air feeding all eight cylinders dives through the top air
+
+22
+00:01:25.360 --> 00:01:30.200
+filter into that center plenum box and branches out through eight intake runners.
+
+23
+00:01:30.240 --> 00:01:34.560
+Over the past century, engineers invented three generations of fuel and air
+
+24
+00:01:34.600 --> 00:01:35.700
+delivery up in that valley.
+
+25
+00:01:36.200 --> 00:01:40.640
+Classic '60s muscle car V8s bolted a mechanical carburetor right on top,
+
+26
+00:01:40.680 --> 00:01:45.040
+shaping the throat into a narrow hourglass tube called a venturi where rushing
+
+27
+00:01:45.080 --> 00:01:48.440
+air sped up, dropped pressure by Thaniel Bernoulli's fluid law,
+
+28
+00:01:48.480 --> 00:01:51.140
+and drew fine gasoline spray into the airstream.
+
+29
+00:01:51.920 --> 00:01:56.880
+Today's V8s replace carburetors with computer controlled electronic fuel injection,
+
+30
+00:01:56.920 --> 00:02:02.040
+or EFI, measuring incoming oxygen mass thousands of times a second to spray
+
+31
+00:02:02.080 --> 00:02:07.280
+a laser precise 14.7 to 1 air to fuel ratio right into each port
+
+32
+00:02:07.320 --> 00:02:08.020
+or cylinder.
+
+33
+00:02:08.600 --> 00:02:12.320
+And when hot rodders want even more horsepower out of the same V8,
+
+34
+00:02:12.360 --> 00:02:16.760
+they add forced induction, either a belt-driven supercharger bolted right
+
+35
+00:02:16.800 --> 00:02:21.960
+atop the V valley or twin exhaust driven spinning turbines called turbochargers,
+
+36
+00:02:22.000 --> 00:02:26.240
+cramming extra compressed air past atmospheric pressure so every power stroke
+
+37
+00:02:26.280 --> 00:02:27.380
+hits twice as hard.
+
+38
+00:02:28.780 --> 00:02:30.540
+Before we press our start button, Griz,
+
+39
+00:02:30.580 --> 00:02:32.740
+and every future mechanic at the table,
+
+40
+00:02:32.780 --> 00:02:37.300
+let's spotlight the single most important life support system that is completely
+
+41
+00:02:37.340 --> 00:02:39.900
+invisible in a dry plastic model kit,
+
+42
+00:02:39.940 --> 00:02:43.200
+pressurized motor oil and the science of tribology.
+
+43
+00:02:43.900 --> 00:02:48.220
+Our plastic V8 spins dry at slow electric motor RPM,
+
+44
+00:02:48.260 --> 00:02:53.100
+but in a real metal V8 spinning at 5,000 RPM under tons of combustion
+
+45
+00:02:53.140 --> 00:02:57.580
+load, if bare steel crankshaft journals rub directly against bare metal rod
+
+46
+00:02:57.620 --> 00:03:00.660
+bearings for even 5 seconds without oil,
+
+47
+00:03:00.700 --> 00:03:04.220
+friction heat would weld the bearing solid and throw a connecting rod right
+
+48
+00:03:04.260 --> 00:03:05.360
+through the side of the block.
+
+49
+00:03:06.060 --> 00:03:09.060
+How does motor oil stop metal from touching metal?
+
+50
+00:03:09.100 --> 00:03:13.940
+An oil pump down in the bottom oil pan pressurizes oil to 50 PSI
+
+51
+00:03:13.980 --> 00:03:17.100
+and pumps it through hidden holes drilled right through the middle of the
+
+52
+00:03:17.140 --> 00:03:18.200
+spinning crankshaft.
+
+53
+00:03:18.660 --> 00:03:24.340
+As each journal spins fast, it drags oil into a microscopic rock hard pressurized
+
+54
+00:03:24.380 --> 00:03:29.680
+liquid cushion only 1/1000 of an inch thick called a hydrodynamic oil wedge.
+
+55
+00:03:30.020 --> 00:03:34.500
+The crankshaft literally hydroplanes on liquid oil without touching metal.
+
+56
+00:03:34.540 --> 00:03:39.280
+And Griz, here is the polymer chemistry behind a bottle of 5W-30 motor oil.
+
+57
+00:03:39.760 --> 00:03:43.120
+Ordinary oil turns thick like cold honey on a winter morning.
+
+58
+00:03:43.160 --> 00:03:45.440
+That's what W stands for, winter.
+
+59
+00:03:45.480 --> 00:03:48.600
+Yet, turns watery thin at 212 degrees.
+
+60
+00:03:48.640 --> 00:03:53.520
+Chemists solve both opposites at once by dissolving coiled long chain viscosity
+
+61
+00:03:53.560 --> 00:03:57.080
+modifier polymers into lightweight 5 weight base oil.
+
+62
+00:03:57.600 --> 00:04:02.160
+When cold, those polymer chains curl up into tiny compact balls so the oil
+
+63
+00:04:02.200 --> 00:04:03.920
+flows fast at startup.
+
+64
+00:04:03.960 --> 00:04:08.400
+As the engine heats up, the polymer chains uncoil like millions of microscopic
+
+65
+00:04:08.440 --> 00:04:12.480
+spaghetti arms, gently tangling to keep the oil thick and protective like
+
+66
+00:04:12.520 --> 00:04:13.380
+a 30 weight oil.
+
+67
+00:04:14.980 --> 00:04:18.940
+Now, let's settle a question that even grown-up car fans argue about at gas
+
+68
+00:04:18.980 --> 00:04:24.620
+stations. What is the exact difference between torque and horsepower?
+
+69
+00:04:24.660 --> 00:04:28.360
+Picture trying to loosen a tight lug nut with a one-foot wrench.
+
+70
+00:04:28.700 --> 00:04:32.300
+If you push on the end of that one-foot wrench with 100 pounds of
+
+71
+00:04:32.340 --> 00:04:37.900
+force, you are applying 100 pound-feet of torque even before the bolt turns.
+
+72
+00:04:37.940 --> 00:04:42.240
+Torque is pure twisting force, force times lever distance.
+
+73
+00:04:42.620 --> 00:04:46.580
+In a truck or muscle car, torque is what pins your shoulders back against
+
+74
+00:04:46.620 --> 00:04:50.540
+the seat at a green light and pulls a heavy camper or boat trailer
+
+75
+00:04:50.580 --> 00:04:52.740
+effortlessly up a steep ramp.
+
+76
+00:04:52.780 --> 00:04:53.680
+So what is horsepower?
+
+77
+00:04:54.380 --> 00:04:58.540
+Horsepower is how fast you keep delivering that torque over time,
+
+78
+00:04:58.580 --> 00:05:00.860
+work divided by time.
+
+79
+00:05:00.900 --> 00:05:05.540
+Back in the 1780s, Scottish steam engine pioneer James Watt needed a way to
+
+80
+00:05:05.580 --> 00:05:09.960
+tell coal mine owners how many real draft horses his new engines could replace.
+
+81
+00:05:10.700 --> 00:05:15.220
+Watt timed strong mine horses pulling coal buckets up vertical pulley shafts
+
+82
+00:05:15.260 --> 00:05:20.420
+and measured that one strong horse could lift 550 pounds one foot straight
+
+83
+00:05:20.460 --> 00:05:24.480
+up in one second, 33,000 foot-pounds per minute.
+
+84
+00:05:25.100 --> 00:05:27.740
+Convert spinning crankshaft radians into minutes,
+
+85
+00:05:27.780 --> 00:05:31.220
+and you get the most famous equation in automotive engineering.
+
+86
+00:05:31.260 --> 00:05:37.080
+Horsepower equals torque times RPM divided by 5,252.
+
+87
+00:05:37.780 --> 00:05:40.060
+Check out that math trick to amaze your friends.
+
+88
+00:05:40.100 --> 00:05:45.940
+At exactly 5,252 RPM, 5252 cancels out,
+
+89
+00:05:45.980 --> 00:05:48.300
+meaning on every dyno graph in the world,
+
+90
+00:05:48.340 --> 00:05:54.400
+torque and horsepower are always the exact same number at 5,252 RPM.
+
+91
+00:05:55.860 --> 00:05:59.500
+All right, Thaniel, Griz, Haddie, James, Laila,
+
+92
+00:05:59.540 --> 00:06:05.820
+Ben, and Gramps, open your booklet to pages P23 through P25 for steps 36
+
+93
+00:06:05.860 --> 00:06:06.600
+through 39.
+
+94
+00:06:07.180 --> 00:06:09.980
+It is first start time.
+
+95
+00:06:10.020 --> 00:06:14.420
+Way back in episode one, we already preloaded three fresh AA batteries into
+
+96
+00:06:14.460 --> 00:06:16.940
+our blue display stand for step 36,
+
+97
+00:06:16.980 --> 00:06:17.840
+smart planning.
+
+98
+00:06:18.340 --> 00:06:21.580
+Now, look at the back of the blue display stand for steps 37 and
+
+99
+00:06:21.620 --> 00:06:24.700
+38. You have two separate power sockets,
+
+100
+00:06:24.740 --> 00:06:26.860
+jack A and jack B.
+
+101
+00:06:26.900 --> 00:06:30.500
+Take the power cable coming down from the rear gray drive motor and push
+
+102
+00:06:30.540 --> 00:06:33.380
+its plug firmly into its matching rear socket,
+
+103
+00:06:33.420 --> 00:06:37.060
+and plug the ignition LED cable from the rear distributors firmly into the
+
+104
+00:06:37.100 --> 00:06:37.800
+second socket.
+
+105
+00:06:38.360 --> 00:06:40.040
+Remember our golden cable rule.
+
+106
+00:06:40.080 --> 00:06:42.920
+Whenever you unplug or plug those connectors,
+
+107
+00:06:42.960 --> 00:06:45.560
+always pinch the thick plastic plug body.
+
+108
+00:06:45.600 --> 00:06:47.600
+Never yank on the thin wires.
+
+109
+00:06:47.640 --> 00:06:51.880
+Now, notice why the manual does step 39 before putting the top valley cover
+
+110
+00:06:51.920 --> 00:06:52.140
+on.
+
+111
+00:06:52.720 --> 00:06:56.200
+Have someone switch off or dim the room lights around Gramps' workbench.
+
+112
+00:06:56.240 --> 00:07:01.160
+Count down 3, 2, 1, and press the red start button on the front
+
+113
+00:07:01.200 --> 00:07:01.980
+of the blue base.
+
+114
+00:07:02.680 --> 00:07:04.800
+Listen to that V8 rumble.
+
+115
+00:07:04.840 --> 00:07:07.520
+Watch the seven-blade cooling fan whirl up front.
+
+116
+00:07:07.560 --> 00:07:12.280
+Through the clear heads, watch both camshafts and all 16 red seesaw rockers
+
+117
+00:07:12.320 --> 00:07:13.620
+dance in rapid fire.
+
+118
+00:07:13.920 --> 00:07:17.960
+And look straight down into the open V valley and clear cylinder bores,
+
+119
+00:07:18.000 --> 00:07:22.120
+all eight red LED spark plugs flashing across both banks while eight silver
+
+120
+00:07:22.160 --> 00:07:23.740
+pistons pump smoothly below.
+
+121
+00:07:24.220 --> 00:07:26.700
+Look closely in the dark, just like true engineers.
+
+122
+00:07:26.740 --> 00:07:29.940
+Can you spot which flashes hit near top dead center and which ones catch
+
+123
+00:07:29.980 --> 00:07:32.560
+near bottom dead center from our 14-tooth cam gears?
+
+124
+00:07:34.230 --> 00:07:38.870
+Now, turn to pages P25 and P26 for our final two steps,
+
+125
+00:07:38.910 --> 00:07:44.590
+steps 40 and 41, and listen to two awesome custom Speed Shop upgrades before
+
+126
+00:07:44.630 --> 00:07:45.770
+driving those last screws.
+
+127
+00:07:46.450 --> 00:07:51.150
+In step 40, the clear rectangular intake valley box drops into the center
+
+128
+00:07:51.190 --> 00:07:53.190
+V valley between the two cylinder heads.
+
+129
+00:07:53.230 --> 00:07:58.150
+And in step 41, the bright red top air intake cover bolts right on
+
+130
+00:07:58.190 --> 00:07:59.290
+top of that clear box.
+
+131
+00:07:59.950 --> 00:08:03.030
+First, check orientation on the red top cover.
+
+132
+00:08:03.070 --> 00:08:06.470
+Spot the small alignment notch at one end of the red cover and make
+
+133
+00:08:06.510 --> 00:08:09.910
+sure it faces forward toward the seven-blade cooling fan.
+
+134
+00:08:09.950 --> 00:08:11.550
+Second, here is builder C.
+
+135
+00:08:11.590 --> 00:08:15.390
+J. Holmes's brilliant liftoff inspection hatch mod.
+
+136
+00:08:15.430 --> 00:08:19.390
+If you drive the four lower screws that bolt the clear valley box permanently
+
+137
+00:08:19.430 --> 00:08:22.630
+down onto the cylinder heads, you seal the center valley shut,
+
+138
+00:08:22.670 --> 00:08:26.030
+making it hard to look straight down at your flashing spark plugs or dust
+
+139
+00:08:26.070 --> 00:08:26.830
+inside later.
+
+140
+00:08:27.230 --> 00:08:32.470
+Instead, drive only the four upper medium Screw B fasteners in step 41 that
+
+141
+00:08:32.510 --> 00:08:35.630
+bolt the red top cover securely to the clear valley box,
+
+142
+00:08:35.670 --> 00:08:38.850
+and leave the four lower valley to head screws in your spare parts bag.
+
+143
+00:08:39.550 --> 00:08:43.390
+Because the clear valley box still nests snugly over the cylinder head locating
+
+144
+00:08:43.430 --> 00:08:45.670
+pins, it sits rock solid while running,
+
+145
+00:08:45.710 --> 00:08:49.270
+yet Thaniel can lift the whole red hood assembly right off in one second
+
+146
+00:08:49.310 --> 00:08:52.250
+anytime he wants to give friends a live open valley tour.
+
+147
+00:08:53.150 --> 00:08:56.350
+Third, if the sound speaker underneath the blue base sounds a little loud
+
+148
+00:08:56.390 --> 00:09:00.150
+indoors, stick a small strip of blue painter's tape across half the speaker
+
+149
+00:09:00.190 --> 00:09:02.410
+holes underneath to tune the volume just right.
+
+150
+00:09:02.950 --> 00:09:06.430
+And don't panic when you see three or four leftover Screw B and screw
+
+151
+00:09:06.470 --> 00:09:08.950
+C fasteners and an extra spring in your tray.
+
+152
+00:09:08.990 --> 00:09:12.310
+The factory includes spares on purpose, bagged and labeled them inside the
+
+153
+00:09:12.350 --> 00:09:12.650
+box.
+
+154
+00:09:14.270 --> 00:09:19.110
+Put your magnetized blue screwdriver down on the mat and give yourselves a
+
+155
+00:09:19.150 --> 00:09:24.030
+standing ovation. Lead builder Thaniel, chief chemist Griz,
+
+156
+00:09:24.070 --> 00:09:28.610
+senior engineers Haddie and James, and junior crew Laila and Ben.
+
+157
+00:09:29.310 --> 00:09:34.790
+Under Gramps' supervision, you didn't just snap together 270 plastic pieces
+
+158
+00:09:34.830 --> 00:09:41.510
+across 41 steps. You now understand what happens under the hood of every gasoline
+
+159
+00:09:41.550 --> 00:09:43.050
+and diesel vehicle on the road.
+
+160
+00:09:43.790 --> 00:09:48.630
+Internal versus external combustion, octane exothermic chemistry,
+
+161
+00:09:48.670 --> 00:09:52.590
+crank and rod kinematics, 90-degree cross-plane balance,
+
+162
+00:09:52.630 --> 00:09:55.830
+chromoly steel and silicon-aluminum metallurgy,
+
+163
+00:09:55.870 --> 00:10:01.070
+the 720-degree four-stroke Otto cycle, the ideal gas law,
+
+164
+00:10:01.110 --> 00:10:05.550
+atmospheric volumetric efficiency, sodium-cooled exhaust valves,
+
+165
+00:10:05.590 --> 00:10:09.550
+camshaft timing ratios, elastomer polymer chemistry,
+
+166
+00:10:09.590 --> 00:10:12.950
+the second law of thermodynamics in 50/50 antifreeze,
+
+167
+00:10:12.990 --> 00:10:17.230
+20,000-volt Faraday spark plasma, firing orders,
+
+168
+00:10:17.270 --> 00:10:22.810
+5W-30 oil tribology, and James Watt's torque versus horsepower equation.
+
+169
+00:10:23.470 --> 00:10:26.250
+That is real engineering mastery.
+
+170
+00:10:27.570 --> 00:10:32.370
+For our final biblical reflection of the entire series,
+
+171
+00:10:32.410 --> 00:10:37.010
+Gramps wants to leave you with a truth from scripture that will shape how
+
+172
+00:10:37.050 --> 00:10:41.490
+you view every class you study, every tool you pick up,
+
+173
+00:10:41.530 --> 00:10:45.230
+and every career you pursue for the rest of your lives.
+
+174
+00:10:46.330 --> 00:10:52.410
+Sometimes people mistakenly think God only cares about church building jobs
+
+175
+00:10:52.450 --> 00:10:56.090
+like pastors, missionaries, or choir leaders,
+
+176
+00:10:56.130 --> 00:11:00.450
+and that science, chemistry, mechanics, engineering,
+
+177
+00:11:00.490 --> 00:11:06.130
+woodworking, medicine, or business are secular things God doesn't really care
+
+178
+00:11:06.170 --> 00:11:06.750
+much about.
+
+179
+00:11:07.690 --> 00:11:13.970
+Open your Bible to Exodus chapter 31 and look at a breathtaking surprise.
+
+180
+00:11:14.010 --> 00:11:20.170
+Who is the very first person in all of scripture explicitly described as being
+
+181
+00:11:20.210 --> 00:11:22.070
+filled with the spirit of God?
+
+182
+00:11:22.950 --> 00:11:26.690
+Not a king, not a general, and not a priest.
+
+183
+00:11:26.730 --> 00:11:32.030
+It was a master craftsman, engineer, and metalworker named Bezalel.
+
+184
+00:11:32.890 --> 00:11:38.610
+Listen to God's own words to Moses in Exodus chapter 31 verses 1 through
+
+185
+00:11:38.650 --> 00:11:42.170
+5. The Lord said to Moses, see,
+
+186
+00:11:42.210 --> 00:11:45.930
+I have called by name Bezalel, the son of Uri,
+
+187
+00:11:45.970 --> 00:11:48.190
+son of Hur, of the tribe of Judah.
+
+188
+00:11:48.730 --> 00:11:51.450
+And I have filled him with the spirit of God,
+
+189
+00:11:51.490 --> 00:11:56.290
+with ability and intelligence, with knowledge and all craftsmanship,
+
+190
+00:11:56.330 --> 00:12:00.250
+to devise artistic designs, to work in gold,
+
+191
+00:12:00.290 --> 00:12:03.970
+silver, and bronze, in cutting stones for setting,
+
+192
+00:12:04.010 --> 00:12:07.470
+and in carving wood, to work in every craft.
+
+193
+00:12:08.210 --> 00:12:12.130
+Did you hear where mechanical skill, sharp intelligence,
+
+194
+00:12:12.170 --> 00:12:16.370
+scientific knowledge, and hands-on craftsmanship come from?
+
+195
+00:12:16.410 --> 00:12:18.710
+Straight from God's own spirit.
+
+196
+00:12:19.550 --> 00:12:22.530
+When you understand mathematics, chemistry,
+
+197
+00:12:22.570 --> 00:12:28.210
+physics, and machines, you are thinking God's structured thoughts after him
+
+198
+00:12:28.250 --> 00:12:30.550
+and reflecting the image of the creator.
+
+199
+00:12:31.270 --> 00:12:33.910
+And why does God give us strong hands,
+
+200
+00:12:33.950 --> 00:12:39.670
+curious minds, and the ability to earn an honest living and fix broken things?
+
+201
+00:12:39.710 --> 00:12:43.650
+Not just to pile up toys or brag about how smart we are.
+
+202
+00:12:44.190 --> 00:12:49.390
+Listen to two short New Testament verses that show God's grand purpose for
+
+203
+00:12:49.430 --> 00:12:54.750
+our skills. In Ephesians chapter 4 verse 28,
+
+204
+00:12:54.790 --> 00:12:59.830
+Paul writes, let him labor, doing honest work with his own hands,
+
+205
+00:12:59.870 --> 00:13:03.210
+so that he may have something to share with anyone in need.
+
+206
+00:13:03.990 --> 00:13:09.510
+And the apostle Peter adds in 1 Peter chapter 4 verses 10 and 11,
+
+207
+00:13:09.550 --> 00:13:13.870
+as each has received a gift, use it to serve one another,
+
+208
+00:13:13.910 --> 00:13:17.390
+as good stewards of God's varied grace,
+
+209
+00:13:17.430 --> 00:13:22.250
+in order that in everything God may be glorified through Jesus Christ.
+
+210
+00:13:22.590 --> 00:13:26.830
+To him belong glory and dominion forever and ever.
+
+211
+00:13:26.870 --> 00:13:32.630
+Amen. Think about what you can do down the road when you master real
+
+212
+00:13:32.670 --> 00:13:34.530
+knowledge and honest work.
+
+213
+00:13:35.210 --> 00:13:39.570
+You might be the person who fixes a widowed neighbor's stalled car on a
+
+214
+00:13:39.610 --> 00:13:42.570
+rainy night when she can't afford a tow truck.
+
+215
+00:13:42.610 --> 00:13:47.530
+You might invent cleaner engines, discover life-saving medicines in a chemistry
+
+216
+00:13:47.570 --> 00:13:53.330
+lab, build a strong business that provides jobs and gives generously to missions,
+
+217
+00:13:53.370 --> 00:13:57.150
+or teach your own children and grandchildren around a workbench one day.
+
+218
+00:13:58.010 --> 00:14:03.530
+Thaniel, Griz, Haddie, James, Laila, and Ben,
+
+219
+00:14:03.570 --> 00:14:05.890
+never be afraid of hard subjects.
+
+220
+00:14:05.930 --> 00:14:10.030
+Stay endlessly curious about the awesome world God created.
+
+221
+00:14:10.330 --> 00:14:15.970
+Build every unseen detail with integrity and use your hands and your minds
+
+222
+00:14:16.010 --> 00:14:20.130
+to love neighbors and glorify the Lord Jesus Christ.
+
+223
+00:14:20.170 --> 00:14:22.110
+Congratulations from Gramps.
+
+224
+00:14:22.370 --> 00:14:24.630
+We'll see you right here at the workbench.
